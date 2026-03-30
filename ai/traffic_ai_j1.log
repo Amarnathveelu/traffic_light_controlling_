@@ -1,0 +1,39 @@
+2026-03-21 18:27:57,350 [J1] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:27:57,351 [J1] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:28:00,984 [J1] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:28:01,483 [J1] detection: YOLO model loaded and warmed up.
+2026-03-21 18:28:01,515 [J1] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:28:01,556 [J1] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:28:24,832 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:28:51,375 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:29:18,109 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:29:39,210 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:29:54,419 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:30:09,672 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:30:25,656 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:30:50,303 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:31:18,215 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:31:34,884 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:32:03,959 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:32:26,520 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:32:48,657 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:33:13,567 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:33:38,929 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:33:59,919 [J1] video_capture: Video file ended – looping back to start.
+2026-03-21 18:34:07,830 [J1] main: Shutting down pipeline…

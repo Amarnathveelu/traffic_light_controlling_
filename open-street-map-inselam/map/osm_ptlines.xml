@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ptLines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/ptlines_file.xsd">
+    <ptLine id="11125362" name="Bus RH: Ueberau =&gt; Darmstadt Hbf" line="RH" type="bus" vClass="bus" completeness="0.02" missingBefore="41" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11125363" name="Bus GB: Groß-Bieberau =&gt; Darmstadt Hbf" line="GB" type="bus" vClass="bus" completeness="0.03" missingBefore="33" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11133798" name="Bus MO1: Rohrbach =&gt; Darmstadt Hbf" line="MO1" type="bus" vClass="bus" completeness="0.02" missingBefore="37" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11619449" name="Bus 672: Dieburg =&gt; Darmstadt (Schülerfahrt nachmittags)" line="672" type="bus" vClass="bus" completeness="0.02" missingBefore="40" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11619450" name="Bus 672: Dieburg =&gt; Darmstadt (Schülerfahrt morgens)" line="672" type="bus" vClass="bus" completeness="0.02" missingBefore="41" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11619452" name="Bus 672: Darmstadt =&gt; Dieburg (Schülerfahrt morgens)" line="672" type="bus" vClass="bus" completeness="0.02" missingBefore="4" missingAfter="48">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11619453" name="Bus 672: Dieburg =&gt; Darmstadt" line="672" type="bus" vClass="bus" completeness="0.02" missingBefore="36" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11620350" name="Bus 673: Darmstadt =&gt; Gundernhausen Stetteritz (über Roßdorf Justin-Wagner-Schule)" line="673" type="bus" vClass="bus" completeness="0.03" missingBefore="3" missingAfter="29">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="11620351" name="Bus 673: Gundernhausen Stetteritz =&gt; Darmstadt (über Hochstraße)" line="673" type="bus" vClass="bus" completeness="0.04" missingBefore="24" missingAfter="2">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="11620352" name="Bus 673: Darmstadt =&gt; Gundernhausen Hauptstraße" line="673" type="bus" vClass="bus" completeness="0.04" missingBefore="3" missingAfter="24">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="11620353" name="Bus 673: Darmstadt =&gt; Gundernhausen Stetteritz" line="673" type="bus" vClass="bus" completeness="0.03" missingBefore="3" missingAfter="27">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="12771908" name="Bus 671: Wiebelsbach =&gt; Darmstadt (über Dieburg Hochschule und Dieburg Bahnhof)" line="671" type="bus" vClass="bus" completeness="0.02" missingBefore="37" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="12771909" name="Bus 671: Groß-Umstadt =&gt; Darmstadt (nicht über Dieburg Hochschule)" line="671" type="bus" vClass="bus" completeness="0.04" missingBefore="19" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="12835765" name="Bus WE1: Erzhausen =&gt; Darmstadt Schloß" line="WE1" type="bus" vClass="bus" completeness="0.02" missingBefore="42" missingAfter="1">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="12837203" name="Bus WE1: Darmstadt Schloß =&gt; Gräfenhausen (Nachtfahrt)" line="WE1" type="bus" vClass="bus" completeness="0.02" missingBefore="1" missingAfter="43">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="12840975" name="Bus WE2: Worfelden =&gt; Darmstadt Schloß" line="WE2" type="bus" vClass="bus" completeness="0.03" missingBefore="28" missingAfter="1">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="13561744" name="Bus X14: Walldorf =&gt; Darmstadt" line="X14" type="bus" vClass="bus" completeness="0.03" missingBefore="28">
+        <busStop id="8225486152" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="13561745" name="Bus X14: Darmstadt =&gt; Walldorf" line="X14" type="bus" vClass="bus" completeness="0.07" missingAfter="28">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <busStop id="8225486152" name="Mathildenplatz" />
+        <busStop id="8224276165" name="Mathildenplatz Platz 14" />
+    </ptLine>
+    <ptLine id="13603098" name="Bus X69: Reichelsheim =&gt; Darmstadt" line="X69" type="bus" vClass="bus" completeness="0.06" missingBefore="33">
+        <route edges="53323929#0 53323929#1 4099808#0 4099808#1 249682388#0 249682388#2" />
+        <busStop id="8225486150" name="Mathildenplatz" />
+        <busStop id="7542261742" name="Mathildenplatz Platz 17" />
+    </ptLine>
+    <ptLine id="13623728" name="Bus 671: Darmstadt =&gt; Schaafheim (Nachtverkehr)" line="671" type="bus" vClass="bus" completeness="0.03" missingBefore="4" missingAfter="32">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="171051" name="Bus MO1: Darmstadt Hbf =&gt; Rohrbach" line="MO1" type="bus" vClass="bus" completeness="0.02" missingBefore="4" missingAfter="36">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="1897879" name="Bus K: Anne-Frank-Straße =&gt; Alfred-Messel-Weg" line="K" type="bus" vClass="bus" completeness="0.08" missingBefore="16" missingAfter="6">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1 -1328552467 1328552469 -150032770 -700236089" />
+        <busStop id="11141277926" name="Luisenplatz" />
+        <busStop id="-2614084265" name="Alexanderstraße/TU" />
+    </ptLine>
+    <ptLine id="1897880" name="Bus H: Anne-Frank-Straße =&gt; Kesselhutweg" line="H" type="bus" vClass="bus" completeness="0.05" missingBefore="15" missingAfter="6">
+        <route edges="-1328552467 1328552469 -150032770 -700236089" />
+        <busStop id="-2614084265" name="Alexanderstraße/TU" />
+    </ptLine>
+    <ptLine id="1897881" name="Bus K: Alfred-Messel-Weg =&gt; Anne-Frank-Straße" line="K" type="bus" vClass="bus" completeness="0.09" missingBefore="5" missingAfter="15">
+        <busStop id="1629692345" name="Alexanderstraße/TU" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="1897882" name="Bus H: Kesselhutweg =&gt; Anne-Frank-Straße" line="H" type="bus" vClass="bus" completeness="0.05" missingBefore="7" missingAfter="14">
+        <busStop id="1629692345" name="Alexanderstraße/TU" />
+    </ptLine>
+    <ptLine id="2005957" name="Nachtbus n71: Ffm Konstablerwache =&gt; Darmstadt" line="n71" type="bus" vClass="bus" nightService="yes" completeness="0.01" missingBefore="72">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="20102562" name="Bus DG: Darmstadt Mathildenplatz =&gt; Gernsheim Bahnhof" line="DG" type="bus" vClass="bus" completeness="0.02" missingAfter="61">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <busStop id="8225486154" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="214212" name="Bus L: Heinheimer Straße =&gt; TU-Lichtwiese/Campus" line="L" type="bus" vClass="bus" completeness="0.07" missingBefore="6" missingAfter="7">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="2284" name="Bus WE1: Darmstadt Schloß =&gt; Erzhausen" line="WE1" type="bus" vClass="bus" completeness="0.02" missingBefore="1" missingAfter="42">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="2398942" name="Bus X74: Darmstadt =&gt; Ober-Roden" line="X74" type="bus" vClass="bus" completeness="0.03" missingBefore="3" missingAfter="27">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="2627236" name="Bus WE2: Darmstadt Schloß =&gt; Worfelden" line="WE2" type="bus" vClass="bus" completeness="0.03" missingBefore="1" missingAfter="27">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="2917611" name="Bus 673: Gundernhausen Stetteritz =&gt; Darmstadt" line="673" type="bus" vClass="bus" completeness="0.04" missingBefore="23" missingAfter="2">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3045546" name="Bus RH: Darmstadt Hbf =&gt; Ueberau" line="RH" type="bus" vClass="bus" completeness="0.02" missingBefore="4" missingAfter="40">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3077999" name="Bus X71: Darmstadt =&gt; Wiebelsbach" line="X71" type="bus" vClass="bus" completeness="0.04" missingBefore="3" missingAfter="24">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486154" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="3081231" name="Bus GB: Darmstadt Hbf =&gt; Groß-Bieberau" line="GB" type="bus" vClass="bus" completeness="0.03" missingBefore="4" missingAfter="34">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3425811" name="Bus X78 (Hauptroute): Groß-Zimmern Friedensschule =&gt; Darmstadt Luisenplatz" line="X78" type="bus" vClass="bus" completeness="0.08" missingBefore="11">
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3425856" name="Bus X78 (Var. A): Groß-Zimmern Bertha-von-Suttner-Straße =&gt; Darmstadt Luisenplatz" line="X78" type="bus" vClass="bus" completeness="0.08" missingBefore="11">
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3426233" name="Bus X78 (Var. B): Darmstadt Hbf =&gt; Groß-Umstadt-Semd Schule" line="X78" type="bus" vClass="bus" completeness="0.05" missingBefore="3" missingAfter="18">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="3426572" name="Bus X78 (Var. C): Darmstadt Hbf =&gt; Groß-Zimmern-Klein-Zimmern Markstraße" line="X78" type="bus" vClass="bus" completeness="0.05" missingBefore="3" missingAfter="15">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486153" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="3426888" name="Bus X15: Darmstadt Mathildenplatz =&gt; Mörfelden-Walldorf =&gt; Ffm Flughafen Terminal 1" line="X15" type="bus" vClass="bus" completeness="0.05" missingAfter="35">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <busStop id="8225486152" name="Mathildenplatz" />
+        <busStop id="8224276165" name="Mathildenplatz Platz 14" />
+    </ptLine>
+    <ptLine id="3426889" name="Bus X15: Ffm Flughafen Terminal 1 =&gt; Mörfelden-Walldorf =&gt; Darmstadt Mathildenplatz" line="X15" type="bus" vClass="bus" completeness="0.05" missingBefore="35">
+        <busStop id="8225486152" name="Mathildenplatz" />
+        <busStop id="8224276165" name="Mathildenplatz Platz 14" />
+    </ptLine>
+    <ptLine id="3428150" name="Bus 671: Groß-Umstadt =&gt; Darmstadt (über Dieburg Hochschule)" line="671" type="bus" vClass="bus" completeness="0.04" missingBefore="22" missingAfter="4">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3433137" name="Bus 671: Darmstadt =&gt; Groß-Umstadt (über Dieburg Hochschule Süd)" line="671" type="bus" vClass="bus" completeness="0.04" missingBefore="4" missingAfter="19">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3433151" name="Bus 671: Darmstadt =&gt; Groß-Umstadt (nicht über Dieburg Hochschule Süd)" line="671" type="bus" vClass="bus" completeness="0.05" missingBefore="4" missingAfter="16">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3443060" name="Bus K: Kleyerstraße =&gt; Alfred-Messel-Weg" line="K" type="bus" vClass="bus" completeness="0.12" missingBefore="9" missingAfter="6">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1 -1328552467 1328552469 -150032770 -700236089" />
+        <busStop id="11141277926" name="Luisenplatz" />
+        <busStop id="-2614084265" name="Alexanderstraße/TU" />
+    </ptLine>
+    <ptLine id="3443169" name="Bus K: Alfred-Messel-Weg =&gt; Kleyerstraße" line="K" type="bus" vClass="bus" completeness="0.12" missingBefore="5" missingAfter="10">
+        <busStop id="1629692345" name="Alexanderstraße/TU" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3450306" name="AirLiner Darmstadt =&gt; Ffm Flughafen" line="AIR" type="bus" vClass="bus" completeness="0.11" missingBefore="2" missingAfter="6">
+        <route edges="53323929#0 53323929#1 4099808#0 4099808#1 -1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 -1201551428" />
+        <busStop id="-747697290" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="3458195" name="Bus L: TU-Lichtwiese/Campus =&gt; Pankratiusstraße" line="L" type="bus" vClass="bus" completeness="0.07" missingBefore="7" missingAfter="6">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="374803" name="Bus 678: Darmstadt =&gt; Groß-Umstadt" line="678" type="bus" vClass="bus" completeness="0.02" missingBefore="3" missingAfter="53">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="381665" name="Bus 672: Darmstadt =&gt; Dieburg" line="672" type="bus" vClass="bus" completeness="0.02" missingBefore="4" missingAfter="40">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <busStop id="11141277926" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="4819724" name="Nachtbus n71: Darmstadt Hbf =&gt; Ffm Konstablerwache" line="n71" type="bus" vClass="bus" nightService="yes" completeness="0.01" missingBefore="7" missingAfter="68">
+        <route edges="254075887 255874475#1 150016535#1 150016538#0 150016538#1 -1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <busStop id="-448660060" name="Luisenplatz" />
+    </ptLine>
+    <ptLine id="7392170" name="Bus NHX: Niedernhausen =&gt; Darmstadt Mathildenplatz" line="NHX" type="bus" vClass="bus" completeness="0.09" missingBefore="31">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2" />
+        <busStop id="-448660060" name="Luisenplatz" />
+        <busStop id="7542261742" name="Mathildenplatz Platz 17" />
+        <busStop id="8225486150" name="Mathildenplatz" />
+    </ptLine>
+    <ptLine id="7392171" name="Bus NHX: Darmstadt Mathildenplatz =&gt; Niedernhausen" line="NHX" type="bus" vClass="bus" completeness="0.05" missingAfter="36">
+        <route edges="249682388#2 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <busStop id="8225486150" name="Mathildenplatz" />
+        <busStop id="7542261742@7392171" name="Mathildenplatz Platz 17" />
+    </ptLine>
+</ptLines>

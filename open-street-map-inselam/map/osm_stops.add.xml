@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09T16:07:46.839568+05:30 by Eclipse SUMO netconvert 1.26.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <type-files value="${SUMO_HOME}\data\typemap\osmNetconvert.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertUrbanDe.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertPedestrians.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertBicycle.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertAerialway.typ.xml"/>
+        <osm-files value="osm_bbox.osm.xml.gz"/>
+    </input>
+
+    <output>
+        <output-file value="osm.net.xml.gz"/>
+        <output.street-names value="true"/>
+        <output.original-names value="true"/>
+        <ptstop-output value="osm_stops.add.xml"/>
+        <ptline-output value="osm_ptlines.xml"/>
+        <ptline-clean-up value="true"/>
+    </output>
+
+    <projection>
+        <proj value="+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+        <tls.default-type value="actuated"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+    <pedestrian>
+        <crossings.guess value="true"/>
+    </pedestrian>
+
+    <railway>
+        <railway.topology.repair value="true"/>
+    </railway>
+
+    <formats>
+        <osm.bike-access value="true"/>
+        <osm.sidewalks value="true"/>
+    </formats>
+
+</netconvertConfiguration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- <busStop id="-2614084265" name="Alexanderstraße/TU" lane="-150032770_1" startPos="398.45" endPos="413.45" friendlyPos="true" lines="K H"/> -->
+    <busStop id="-448660060" name="Luisenplatz" lane="-1420781784#0_0" startPos="1.18" endPos="16.18" friendlyPos="true" lines="RH GB MO1 672 673 671 WE1 K WE2 L n71 NHX"/>
+    <busStop id="-747697290" name="Luisenplatz" lane="-1201551428_0" startPos="101.97" endPos="116.97" friendlyPos="true" lines="AIR"/>
+    <busStop id="11141277926" name="Luisenplatz" lane="1420781784#1_0" startPos="0.00" endPos="0.34" friendlyPos="true" lines="672 WE1 WE2 671 MO1 K n71 L RH GB 678"/>
+    <!-- <busStop id="1629692345" name="Alexanderstraße/TU" lane="1256624655_1" startPos="11.52" endPos="26.52" friendlyPos="true" lines="K H"/> -->
+    <busStop id="7542261742" name="Mathildenplatz Platz 17" lane="249682388#2_2" startPos="25.14" endPos="40.14" friendlyPos="true" lines="X69 NHX"/>
+    <busStop id="7542261742@7392171" name="Mathildenplatz Platz 17" lane="249682388#2_2" startPos="25.14" endPos="40.14" friendlyPos="true" lines="NHX"/>
+    <busStop id="8224276165" name="Mathildenplatz Platz 14" lane="254075887_0" startPos="83.76" endPos="98.76" friendlyPos="true" lines="X14 X15">
+        <access lane="27606162#2_0" pos="30.52" length="36.93" friendlyPos="1"/>
+        <access lane="28320340#1_0" pos="39.05" length="60.99" friendlyPos="1"/>
+        <access lane="693207280#0_0" pos="211.78" length="10.26" friendlyPos="1"/>
+        <access lane="693207280#1_0" pos="0.00" length="10.13" friendlyPos="1"/>
+        <access lane="884930091_0" pos="0.00" length="0.00" friendlyPos="1"/>
+    </busStop>
+    <busStop id="8225486150" name="Mathildenplatz" lane="249682388#2_2" startPos="24.96" endPos="39.96" friendlyPos="true" lines="X69 NHX"/>
+    <busStop id="8225486152" name="Mathildenplatz" lane="254075887_0" startPos="83.86" endPos="98.86" friendlyPos="true" lines="X14 X15">
+        <access lane="27606162#2_0" pos="30.53" length="31.18" friendlyPos="1"/>
+        <access lane="28320340#1_0" pos="36.75" length="56.38" friendlyPos="1"/>
+        <access lane="693207280#0_0" pos="211.78" length="15.73" friendlyPos="1"/>
+        <access lane="693207280#1_0" pos="0.00" length="15.64" friendlyPos="1"/>
+        <access lane="884930091_0" pos="0.00" length="5.76" friendlyPos="1"/>
+    </busStop>
+    <busStop id="8225486153" name="Mathildenplatz" lane="254075887_0" startPos="29.62" endPos="44.62" friendlyPos="true" lines="673 X74 X78">
+        <access lane="27606162#1_0" pos="65.37" length="32.21" friendlyPos="1"/>
+        <access lane="27606162#2_0" pos="0.00" length="48.43" friendlyPos="1"/>
+        <access lane="28320340#1_0" pos="47.96" length="50.35" friendlyPos="1"/>
+        <access lane="28320340#2_0" pos="0.00" length="43.46" friendlyPos="1"/>
+        <access lane="693207280#0_0" pos="160.19" length="13.53" friendlyPos="1"/>
+    </busStop>
+    <busStop id="8225486154" name="Mathildenplatz" lane="254075887_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="DG X71">
+        <access lane="27606162#0_0" pos="12.81" length="60.98" friendlyPos="1"/>
+        <access lane="27606162#1_0" pos="28.25" length="32.16" friendlyPos="1"/>
+        <access lane="28320340#2_0" pos="28.75" length="76.14" friendlyPos="1"/>
+        <access lane="34839446#0_0" pos="8.34" length="55.35" friendlyPos="1"/>
+        <access lane="693207280#0_0" pos="123.08" length="12.28" friendlyPos="1"/>
+    </busStop>
+</additional>

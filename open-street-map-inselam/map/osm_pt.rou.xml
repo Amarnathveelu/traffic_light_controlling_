@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09 16:07:51.885711 by Eclipse SUMO osmWebWizard.py v1_26_0+0000-fa7df22d7f1
+<configuration>
+    <net-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.net.xml.gz"/>
+    <ptlines-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm_ptlines.xml"/>
+    <ptstops-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm_stops.add.xml"/>
+    <output-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm_pt.rou.xml"/>
+    <stopinfos-file value="C:\Users\Administrator\2026-03-09-16-06-41\stopinfos.xml"/>
+    <routes-file value="C:\Users\Administrator\2026-03-09-16-06-41\vehroutes.xml"/>
+    <trips-file value="C:\Users\Administrator\2026-03-09-16-06-41\trips.trips.xml"/>
+    <end value="1500.0"/>
+    <min-stops value="0"/>
+    <extend-to-fringe value="True"/>
+    <random-begin value="True"/>
+    <seed value="42"/>
+    <ignore-errors value="True"/>
+    <vtype-prefix value="pt_"/>
+    <verbose value="True"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="pt_bus" vClass="bus"/>
+    <vType id="pt_tram" vClass="tram"/>
+    <vType id="pt_train" vClass="rail"/>
+    <vType id="pt_subway" vClass="subway"/>
+    <vType id="pt_light_rail" vClass="rail_urban"/>
+    <vType id="pt_monorail" vClass="rail_urban"/>
+    <vType id="pt_trolleybus" vClass="bus"/>
+    <vType id="pt_minibus" vClass="bus"/>
+    <vType id="pt_share_taxi" vClass="taxi"/>
+    <vType id="pt_aerialway" vClass="cable_car" length="2.5" width="2" personCapacity="4"/>
+    <vType id="pt_ferry" vClass="ship"/>
+    <route id="pt_bus_671:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="73.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_671:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+    </route>
+    <route id="pt_bus_671:2" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="96.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_671:3" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="73.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_671:4" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="91.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_671:5" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="123.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_672:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="74.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_672:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+    </route>
+    <route id="pt_bus_672:2" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="57.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_672:3" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="57.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_672:4" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="160.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_673:0" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="39.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_673:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" >
+    </route>
+    <route id="pt_bus_673:2" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="72.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_673:3" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="78.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_673:4" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" >
+        <stop busStop="-448660060" duration="20" until="35.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_678:0" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="134.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_AIR:0" edges="53323929#0 53323929#1 4099808#0 4099808#1 -1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 -1201551428" >
+        <stop busStop="-747697290" duration="20" until="139.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_DG:0" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" >
+        <stop busStop="8225486154" duration="20" until="35.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_GB:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="67.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_GB:1" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="127.0"/> <!-- Luisenplatz -->
+    </route>
+
+    
+    <route id="pt_bus_L:0" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="161.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_L:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="40.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_MO1:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+    </route>
+    <route id="pt_bus_MO1:1" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="129.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_NHX:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 249682388#2" >
+        <stop busStop="-448660060" duration="20" until="41.0"/> <!-- Luisenplatz -->
+        <stop busStop="8225486150" duration="20" until="144.0" jump="6.107161130227794"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_NHX:1" edges="249682388#2 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486150" duration="20" until="41.0"/> <!-- Mathildenplatz -->
+        <stop busStop="7542261742@7392171" duration="20" until="72.0"/> <!-- Mathildenplatz Platz 17 -->
+    </route>
+    <route id="pt_bus_RH:0" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="40.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_RH:1" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="105.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_WE1:0" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="55.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_WE1:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="52.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_WE1:2" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="73.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_WE2:0" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="66.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_WE2:1" edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+    </route>
+    <route id="pt_bus_X14:0" edges="254075887" >
+        <stop busStop="8225486152" duration="20" until="46.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_X14:1" edges="254075887 254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" >
+        <stop busStop="8224276165" duration="20" until="78.0" jump="12.483185011646786"/> <!-- Mathildenplatz Platz 14 -->
+    </route>
+    <route id="pt_bus_X15:0" edges="254075887 254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" >
+        <stop busStop="8225486152" duration="20" until="77.0"/> <!-- Mathildenplatz -->
+        <stop busStop="8224276165" duration="20" until="152.0" jump="12.483185011646786"/> <!-- Mathildenplatz Platz 14 -->
+    </route>
+    <route id="pt_bus_X15:1" edges="254075887 254075887" >
+        <stop busStop="8224276165" duration="20" until="81.0" jump="12.483185011646786"/> <!-- Mathildenplatz Platz 14 -->
+    </route>
+    <route id="pt_bus_X69:0" edges="53323929#0 53323929#1 4099808#0 4099808#1 249682388#0 249682388#2" >
+        <stop busStop="8225486150" duration="20" until="101.0"/> <!-- Mathildenplatz -->
+        <stop busStop="7542261742" duration="20" until="132.0"/> <!-- Mathildenplatz Platz 17 -->
+    </route>
+    <route id="pt_bus_X71:0" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486154" duration="20" until="35.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_X74:0" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="41.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_X78:0" edges="-1420781784#0" >
+        <stop busStop="-448660060" duration="20" until="36.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_X78:1" edges="-1420781784#0" >
+        <stop busStop="-448660060" duration="20" until="35.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_X78:2" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="40.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_X78:3" edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" >
+        <stop busStop="8225486153" duration="20" until="72.0"/> <!-- Mathildenplatz -->
+    </route>
+    <route id="pt_bus_n71:0" edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" >
+        <stop busStop="11141277926" duration="20" until="154.0"/> <!-- Luisenplatz -->
+    </route>
+    <route id="pt_bus_n71:1" edges="254075887 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" >
+        <stop busStop="-448660060" duration="20" until="72.0"/> <!-- Luisenplatz -->
+        <stop edge="254075887" speed="999" jump="18.625301616129104" index="fit"/>
+    </route>
+    <flow id="pt_bus_RH:0" type="pt_bus" route="pt_bus_RH:0" begin="3.0" end="1503.0" period="600" line="RH:0" >
+        <param key="name" value="Bus RH: Ueberau =&gt; Darmstadt Hbf"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_673:3" type="pt_bus" route="pt_bus_673:3" begin="93.0" end="1593.0" period="600" line="673:3" >
+        <param key="name" value="Bus 673: Darmstadt =&gt; Gundernhausen Stetteritz"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_671:0" type="pt_bus" route="pt_bus_671:0" begin="126.0" end="1626.0" period="600" line="671:0" >
+        <param key="name" value="Bus 671: Wiebelsbach =&gt; Darmstadt (über Dieburg Hochschule und Dieburg Bahnhof)"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_671:1" type="pt_bus" route="pt_bus_671:1" begin="126.0" end="1626.0" period="600" line="671:1" >
+        <param key="name" value="Bus 671: Groß-Umstadt =&gt; Darmstadt (nicht über Dieburg Hochschule)"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_WE1:0" type="pt_bus" route="pt_bus_WE1:0" begin="131.0" end="1631.0" period="600" line="WE1:0" >
+        <param key="name" value="Bus WE1: Erzhausen =&gt; Darmstadt Schloß"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_WE1:1" type="pt_bus" route="pt_bus_WE1:1" begin="186.0" end="1686.0" period="600" line="WE1:1" >
+        <param key="name" value="Bus WE1: Darmstadt Schloß =&gt; Gräfenhausen (Nachtfahrt)"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_WE2:0" type="pt_bus" route="pt_bus_WE2:0" begin="157.0" end="1657.0" period="600" line="WE2:0" >
+        <param key="name" value="Bus WE2: Worfelden =&gt; Darmstadt Schloß"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_X14:0" type="pt_bus" route="pt_bus_X14:0" begin="136.0" end="1636.0" period="600" line="X14:0" >
+        <param key="name" value="Bus X14: Walldorf =&gt; Darmstadt"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_X14:1" type="pt_bus" route="pt_bus_X14:1" begin="141.0" end="1641.0" period="600" line="X14:1" >
+        <param key="name" value="Bus X14: Darmstadt =&gt; Walldorf"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_X69:0" type="pt_bus" route="pt_bus_X69:0" begin="160.0" end="1660.0" period="600" line="X69:0" >
+        <param key="name" value="Bus X69: Reichelsheim =&gt; Darmstadt"/>
+        <param key="completeness" value="0.06"/>
+    </flow>
+    <flow id="pt_bus_671:2" type="pt_bus" route="pt_bus_671:2" begin="165.0" end="1665.0" period="600" line="671:2" >
+        <param key="name" value="Bus 671: Darmstadt =&gt; Schaafheim (Nachtverkehr)"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_GB:0" type="pt_bus" route="pt_bus_GB:0" begin="15.0" end="1515.0" period="600" line="GB:0" >
+        <param key="name" value="Bus GB: Groß-Bieberau =&gt; Darmstadt Hbf"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_MO1:1" type="pt_bus" route="pt_bus_MO1:1" begin="170.0" end="1670.0" period="600" line="MO1:1" >
+        <param key="name" value="Bus MO1: Darmstadt Hbf =&gt; Rohrbach"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+
+
+    <flow id="pt_bus_n71:0" type="pt_bus" route="pt_bus_n71:0" begin="222.0" end="1722.0" period="600" line="n71:0" >
+        <param key="name" value="Nachtbus n71: Ffm Konstablerwache =&gt; Darmstadt"/>
+        <param key="completeness" value="0.01"/>
+    </flow>
+    <flow id="pt_bus_DG:0" type="pt_bus" route="pt_bus_DG:0" begin="227.0" end="1727.0" period="600" line="DG:0" >
+        <param key="name" value="Bus DG: Darmstadt Mathildenplatz =&gt; Gernsheim Bahnhof"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_L:0" type="pt_bus" route="pt_bus_L:0" begin="253.0" end="1753.0" period="600" line="L:0" >
+        <param key="name" value="Bus L: Heinheimer Straße =&gt; TU-Lichtwiese/Campus"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_WE1:2" type="pt_bus" route="pt_bus_WE1:2" begin="337.0" end="1837.0" period="600" line="WE1:2" >
+        <param key="name" value="Bus WE1: Darmstadt Schloß =&gt; Erzhausen"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_X74:0" type="pt_bus" route="pt_bus_X74:0" begin="321.0" end="1821.0" period="600" line="X74:0" >
+        <param key="name" value="Bus X74: Darmstadt =&gt; Ober-Roden"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_MO1:0" type="pt_bus" route="pt_bus_MO1:0" begin="15.0" end="1515.0" period="600" line="MO1:0" >
+        <param key="name" value="Bus MO1: Rohrbach =&gt; Darmstadt Hbf"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_WE2:1" type="pt_bus" route="pt_bus_WE2:1" begin="337.0" end="1837.0" period="600" line="WE2:1" >
+        <param key="name" value="Bus WE2: Darmstadt Schloß =&gt; Worfelden"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_673:4" type="pt_bus" route="pt_bus_673:4" begin="337.0" end="1837.0" period="600" line="673:4" >
+        <param key="name" value="Bus 673: Gundernhausen Stetteritz =&gt; Darmstadt"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_RH:1" type="pt_bus" route="pt_bus_RH:1" begin="346.0" end="1846.0" period="600" line="RH:1" >
+        <param key="name" value="Bus RH: Darmstadt Hbf =&gt; Ueberau"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_X71:0" type="pt_bus" route="pt_bus_X71:0" begin="353.0" end="1853.0" period="600" line="X71:0" >
+        <param key="name" value="Bus X71: Darmstadt =&gt; Wiebelsbach"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_GB:1" type="pt_bus" route="pt_bus_GB:1" begin="362.0" end="1862.0" period="600" line="GB:1" >
+        <param key="name" value="Bus GB: Darmstadt Hbf =&gt; Groß-Bieberau"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_X78:0" type="pt_bus" route="pt_bus_X78:0" begin="415.0" end="1915.0" period="600" line="X78:0" >
+        <param key="name" value="Bus X78 (Hauptroute): Groß-Zimmern Friedensschule =&gt; Darmstadt Luisenplatz"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_bus_X78:1" type="pt_bus" route="pt_bus_X78:1" begin="451.0" end="1951.0" period="600" line="X78:1" >
+        <param key="name" value="Bus X78 (Var. A): Groß-Zimmern Bertha-von-Suttner-Straße =&gt; Darmstadt Luisenplatz"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_bus_X78:2" type="pt_bus" route="pt_bus_X78:2" begin="392.0" end="1892.0" period="600" line="X78:2" >
+        <param key="name" value="Bus X78 (Var. B): Darmstadt Hbf =&gt; Groß-Umstadt-Semd Schule"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_X78:3" type="pt_bus" route="pt_bus_X78:3" begin="398.0" end="1898.0" period="600" line="X78:3" >
+        <param key="name" value="Bus X78 (Var. C): Darmstadt Hbf =&gt; Groß-Zimmern-Klein-Zimmern Markstraße"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_X15:0" type="pt_bus" route="pt_bus_X15:0" begin="406.0" end="1906.0" period="600" line="X15:0" >
+        <param key="name" value="Bus X15: Darmstadt Mathildenplatz =&gt; Mörfelden-Walldorf =&gt; Ffm Flughafen Terminal 1"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_672:0" type="pt_bus" route="pt_bus_672:0" begin="47.0" end="1547.0" period="600" line="672:0" >
+        <param key="name" value="Bus 672: Dieburg =&gt; Darmstadt (Schülerfahrt nachmittags)"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_X15:1" type="pt_bus" route="pt_bus_X15:1" begin="439.0" end="1939.0" period="600" line="X15:1" >
+        <param key="name" value="Bus X15: Ffm Flughafen Terminal 1 =&gt; Mörfelden-Walldorf =&gt; Darmstadt Mathildenplatz"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_671:3" type="pt_bus" route="pt_bus_671:3" begin="451.0" end="1951.0" period="600" line="671:3" >
+        <param key="name" value="Bus 671: Groß-Umstadt =&gt; Darmstadt (über Dieburg Hochschule)"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_671:4" type="pt_bus" route="pt_bus_671:4" begin="437.0" end="1937.0" period="600" line="671:4" >
+        <param key="name" value="Bus 671: Darmstadt =&gt; Groß-Umstadt (über Dieburg Hochschule Süd)"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_671:5" type="pt_bus" route="pt_bus_671:5" begin="443.0" end="1943.0" period="600" line="671:5" >
+        <param key="name" value="Bus 671: Darmstadt =&gt; Groß-Umstadt (nicht über Dieburg Hochschule Süd)"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_AIR:0" type="pt_bus" route="pt_bus_AIR:0" begin="485.0" end="1985.0" period="600" line="AIR:0" >
+        <param key="name" value="AirLiner Darmstadt =&gt; Ffm Flughafen"/>
+        <param key="completeness" value="0.11"/>
+    </flow>
+    <flow id="pt_bus_L:1" type="pt_bus" route="pt_bus_L:1" begin="528.0" end="2028.0" period="600" line="L:1" >
+        <param key="name" value="Bus L: TU-Lichtwiese/Campus =&gt; Pankratiusstraße"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_678:0" type="pt_bus" route="pt_bus_678:0" begin="508.0" end="2008.0" period="600" line="678:0" >
+        <param key="name" value="Bus 678: Darmstadt =&gt; Groß-Umstadt"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_672:4" type="pt_bus" route="pt_bus_672:4" begin="521.0" end="2021.0" period="600" line="672:4" >
+        <param key="name" value="Bus 672: Darmstadt =&gt; Dieburg"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_672:1" type="pt_bus" route="pt_bus_672:1" begin="47.0" end="1547.0" period="600" line="672:1" >
+        <param key="name" value="Bus 672: Dieburg =&gt; Darmstadt (Schülerfahrt morgens)"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_n71:1" type="pt_bus" route="pt_bus_n71:1" begin="535.0" end="2035.0" period="600" line="n71:1" >
+        <param key="name" value="Nachtbus n71: Darmstadt Hbf =&gt; Ffm Konstablerwache"/>
+        <param key="completeness" value="0.01"/>
+    </flow>
+    <flow id="pt_bus_NHX:0" type="pt_bus" route="pt_bus_NHX:0" begin="604.0" end="2104.0" period="600" line="NHX:0" >
+        <param key="name" value="Bus NHX: Niedernhausen =&gt; Darmstadt Mathildenplatz"/>
+        <param key="completeness" value="0.09"/>
+    </flow>
+    <flow id="pt_bus_NHX:1" type="pt_bus" route="pt_bus_NHX:1" begin="583.0" end="2083.0" period="600" line="NHX:1" >
+        <param key="name" value="Bus NHX: Darmstadt Mathildenplatz =&gt; Niedernhausen"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_672:2" type="pt_bus" route="pt_bus_672:2" begin="47.0" end="1547.0" period="600" line="672:2" >
+        <param key="name" value="Bus 672: Darmstadt =&gt; Dieburg (Schülerfahrt morgens)"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_672:3" type="pt_bus" route="pt_bus_672:3" begin="104.0" end="1604.0" period="600" line="672:3" >
+        <param key="name" value="Bus 672: Dieburg =&gt; Darmstadt"/>
+        <param key="completeness" value="0.02"/>
+    </flow>
+    <flow id="pt_bus_673:0" type="pt_bus" route="pt_bus_673:0" begin="55.0" end="1555.0" period="600" line="673:0" >
+        <param key="name" value="Bus 673: Darmstadt =&gt; Gundernhausen Stetteritz (über Roßdorf Justin-Wagner-Schule)"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_673:1" type="pt_bus" route="pt_bus_673:1" begin="104.0" end="1604.0" period="600" line="673:1" >
+        <param key="name" value="Bus 673: Gundernhausen Stetteritz =&gt; Darmstadt (über Hochstraße)"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+    <flow id="pt_bus_673:2" type="pt_bus" route="pt_bus_673:2" begin="60.0" end="1560.0" period="600" line="673:2" >
+        <param key="name" value="Bus 673: Darmstadt =&gt; Gundernhausen Hauptstraße"/>
+        <param key="completeness" value="0.04"/>
+    </flow>
+</routes>

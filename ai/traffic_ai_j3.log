@@ -1,0 +1,23 @@
+2026-03-21 18:27:59,383 [J3] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:27:59,384 [J3] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction3.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 3,
+  "stream_port": 8767
+}
+2026-03-21 18:28:03,543 [J3] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:28:04,269 [J3] detection: YOLO model loaded and warmed up.
+2026-03-21 18:28:04,314 [J3] video_capture: Video source opened: 1280x720 @ 60.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction3.mp4
+2026-03-21 18:28:04,317 [J3] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:31:58,538 [J3] video_capture: Video file ended – looping back to start.

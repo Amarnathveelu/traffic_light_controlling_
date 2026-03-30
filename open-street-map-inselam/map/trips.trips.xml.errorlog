@@ -1,0 +1,42 @@
+Warning: No connection between edge '1256624655' and edge '-1420781784#0' found.
+Warning: Vehicle '23_bus_K:1' has no valid route from edge '1256624655' to stop edge '-1420781784#0'.
+Warning: No connection between edge '1420781784#1' and edge '-150032770' found.
+Warning: Vehicle '21_bus_K:0' has no valid route from edge '1420781784#1' to stop edge '-150032770'.
+Warning: No connection between edge '254075887' and edge '254075887' found.
+Warning: Vehicle '17_bus_X14:1' has no valid route from edge '254075887' to stop edge '254075887'.
+Warning: Teleporting vehicle '2_bus_MO1:0'; collision with vehicle '1_bus_GB:0', lane='-1420781784#1_0', gap=-13.55, time=16.00, stage=move.
+Warning: Vehicle '2_bus_MO1:0' skips stop on lane '-1420781784#0_0' time=33.00.
+Warning: Vehicle '2_bus_MO1:0' ends teleporting on edge '-1201551425#0', time=34.00.
+Warning: Teleporting vehicle '4_bus_672:1'; collision with vehicle '3_bus_672:0', lane='-1420781784#1_0', gap=-14.49, time=48.00, stage=move.
+Warning: Vehicle '4_bus_672:1' skips stop on lane '-1420781784#0_0' time=53.00.
+Warning: Vehicle '4_bus_672:1' ends teleporting on edge '-1201551425#0', time=54.00.
+Warning: Teleporting vehicle '8_bus_673:1'; collision with vehicle '6_bus_672:3', lane='-1420781784#1_0', gap=-13.64, time=105.00, stage=move.
+Warning: Vehicle '8_bus_673:1' skips stop on lane '-1420781784#0_0' time=122.00.
+Warning: Vehicle '8_bus_673:1' ends teleporting on edge '-1201551425#0', time=123.00.
+Warning: Teleporting vehicle '12_bus_671:1'; collision with vehicle '11_bus_671:0', lane='-1420781784#1_0', gap=-13.60, time=127.00, stage=move.
+Warning: Vehicle '12_bus_671:1' skips stop on lane '-1420781784#0_0' time=131.00.
+Warning: Vehicle '12_bus_671:1' ends teleporting on edge '-1201551425#0', time=132.00.
+Warning: Teleporting vehicle '17_bus_X14:1'; waited too long (blocked, disconnected), lane='254075887_0', time=156.00.
+Warning: Vehicle '17_bus_X14:1' skips stop on lane '254075887_0' time=156.00.
+Warning: Vehicle '17_bus_X14:1' ends teleporting on edge '254075887', time=156.00.
+Warning: No connection between edge '254075887' and edge '254075887' found.
+Warning: Vehicle '39_bus_X15:0' has no valid route from edge '254075887' to stop edge '254075887'.
+Warning: Teleporting vehicle '23_bus_K:1'; waited too long (wrong lane, disconnected), lane='1256624655_1', time=289.00.
+Warning: Teleporting vehicle '21_bus_K:0'; waited too long (wrong lane, disconnected), lane='1420781784#1_0', time=337.00.
+Warning: Teleporting vehicle '31_bus_673:4'; collision with vehicle '30_bus_WE2:1', lane='-1420781784#1_0', gap=-14.50, time=338.00, stage=move.
+Warning: Teleporting vehicle '31_bus_673:4'; collision with vehicle '28_bus_WE1:2', lane='-1420781784#1_0', gap=-13.83, time=338.00, stage=move.
+Warning: Teleporting vehicle '30_bus_WE2:1'; collision with vehicle '28_bus_WE1:2', lane='-1420781784#1_0', gap=-12.53, time=339.00, stage=move.
+Warning: No connection between edge '254075887' and edge '254075887' found.
+Warning: Vehicle '40_bus_X15:1' has no valid route from edge '254075887' to stop edge '254075887'.
+Warning: Vehicle '44_bus_K:2' has no valid route from edge '1420781784#1' to stop edge '-150032770'.
+Warning: Vehicle '45_bus_K:3' has no valid route from edge '1256624655' to stop edge '-1420781784#0'.
+Warning: Vehicle '50_bus_n71:1' has no valid route from edge '254075887' to stop edge '-1420781784#0'.
+Warning: Vehicle '51_bus_NHX:0' has no valid route from edge '249682388#2' to stop edge '249682388#2'.
+Warning: Teleporting vehicle '40_bus_X15:1'; waited too long (blocked, disconnected), lane='254075887_0', time=455.00.
+Warning: Teleporting vehicle '39_bus_X15:0'; waited too long (wrong lane, disconnected), lane='254075887_0', time=497.00.
+Warning: Teleporting vehicle '50_bus_n71:1'; waited too long (wrong lane, disconnected), lane='254075887_0', time=558.00.
+Warning: Teleporting vehicle '45_bus_K:3'; waited too long (wrong lane, disconnected), lane='1256624655_1', time=569.00.
+Warning: 9 total messages of type: No connection between edge '%' and edge '%' found.
+Warning: 7 total messages of type: Teleporting vehicle '%'; waited too long (wrong lane, disconnected), lane='%', time=%.
+Warning: 15 total messages of type: Vehicle '%' ends teleporting on edge '%', time=%.
+Warning: 9 total messages of type: Vehicle '%' skips stop on lane '%' time=%.

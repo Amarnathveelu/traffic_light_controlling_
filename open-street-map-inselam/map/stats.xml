@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-21T17:19:16.898080+05:30 by Eclipse SUMO GUI 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="../map/osm.net.xml.gz"/>
+        <route-files value="../map/osm_pt.rou.xml,../map/osm.bicycle.trips.xml,../map/osm.bus.trips.xml,../map/osm.motorcycle.trips.xml,../map/osm.passenger.trips.xml,../map/osm.pedestrian.rou.xml,../map/osm.truck.trips.xml"/>
+        <additional-files value="../map/osm.poly.xml.gz,../map/osm_stops.add.xml,../map/output.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="../map/tripinfos.xml"/>
+        <stop-output value="../map/stopinfos.xml"/>
+        <statistic-output value="../map/stats.xml"/>
+    </output>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <tls.actuated.jam-threshold value="30"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.adaptation-steps value="18"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <report>
+        <verbose value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="55973"/>
+    </traci_server>
+
+    <gui_only>
+        <gui-settings-file value="../map/osm.view.xml"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="91935.04" clockEnd="91989.08" clockDuration="54.03" traciDuration="2.02" realTimeFactor="7.68" vehicleUpdatesPerSecond="209.99" personUpdatesPerSecond="61.48" begin="0.00" end="415.00" duration="415.00"/>
+    <vehicles loaded="135" inserted="93" running="41" waiting="15"/>
+    <teleports total="12" jam="0" yield="3" wrongLane="0"/>
+    <safety collisions="9" emergencyStops="0" emergencyBraking="0"/>
+    <persons loaded="22" running="12" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="48" routeLength="457.14" speed="6.19" duration="89.79" waitingTime="27.85" timeLoss="42.11" departDelay="4.49" departDelayWaiting="-1.00" totalTravelTime="4310.00" totalDepartDelay="217.11"/>
+    <bikeTripStatistics count="4" routeLength="320.74" speed="3.68" duration="86.50" waitingTime="9.25" timeLoss="18.93" departDelay="0.36" totalTravelTime="346.00"/>
+    <pedestrianStatistics number="9" routeLength="148.20" duration="127.33" timeLoss="23.87"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

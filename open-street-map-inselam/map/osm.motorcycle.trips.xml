@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09 16:07:59.786191 by Eclipse SUMO osmWebWizard.py v1_26_0+0000-fa7df22d7f1
+<configuration>
+    <net-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.net.xml.gz"/>
+    <output-trip-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.motorcycle.trips.xml"/>
+    <route-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.motorcycle.rou.xml"/>
+    <prefix value="motorcycle"/>
+    <trip-attributes value="departLane=&quot;best&quot;"/>
+    <fringe-start-attributes value="departSpeed=&quot;max&quot;"/>
+    <vehicle-class value="motorcycle"/>
+    <fringe-factor value="2"/>
+    <edge-permission value="motorcycle"/>
+    <via-edge-types value="highway.motorway,highway.motorway_link,highway.trunk_link,highway.primary_link,highway.secondary_link,highway.tertiary_link"/>
+    <seed value="44"/>
+    <max-distance value="1200.0"/>
+    <remove-loops value="True"/>
+    <end value="1500.0"/>
+    <insertion-density value="20.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="motorcycle_motorcycle" vClass="motorcycle"/>
+    <trip id="motorcycle0" depart="0.00" from="4099808#0" to="-254075878#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle1" depart="23.67" from="-1420781784#1" to="-1201551427#0" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle2" depart="47.33" from="704995440#0" to="1429110295" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle3" depart="71.00" from="1201551427#0" to="1201551427#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle4" depart="94.66" from="254075878#0" to="1120283293#0" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle5" depart="118.33" from="-1201551425#0" to="1201551427#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle6" depart="141.99" from="249682388#0" to="1120283293#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle7" depart="165.66" from="4073212#0" to="140097189#5" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle8" depart="189.32" from="-1420781784#1" to="1201551431" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle9" depart="212.99" from="249682388#0" to="140097189#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle10" depart="236.65" from="-1420781784#0" to="-1420781784#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle11" depart="260.32" from="-704995440#2" to="254075878#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle12" depart="283.98" from="4073212#0" to="140097189#5" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle13" depart="307.65" from="-254075878#1" to="1408753525" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle14" depart="331.31" from="4073212#1" to="249682388#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle15" depart="354.98" from="1429110295" to="140097189#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle16" depart="378.64" from="254075887" to="-704995440#2" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle17" depart="402.31" from="-254075878#4" to="1120283293#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle18" depart="425.97" from="140097187#2" to="140097189#5" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle19" depart="449.64" from="-254075878#2" to="-1429110295" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle20" depart="473.30" from="53323929#1" to="140097189#5" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle21" depart="496.97" from="254075878#0" to="1429110295" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle22" depart="520.63" from="-254075878#4" to="140097189#4" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle23" depart="544.30" from="-254075878#4" to="1408753525" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle24" depart="567.96" from="255874475#1" to="-1429110295" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle25" depart="591.63" from="53323929#1" to="-254075878#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle26" depart="615.29" from="53323929#0" to="249682388#2" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle27" depart="638.96" from="-1429110295" to="-704995440#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle28" depart="662.62" from="249682388#2" to="-254075878#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle29" depart="686.29" from="255874475#1" to="1429110295" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle30" depart="709.95" from="1201551427#0" to="1201551431" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle31" depart="733.62" from="255874475#1" to="-704995440#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle32" depart="757.28" from="-1408753525" to="254075878#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle33" depart="780.95" from="140097187#1" to="1408753525" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle34" depart="804.61" from="-254075878#2" to="-254075878#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle35" depart="828.28" from="4099808#1" to="1120283293#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle36" depart="851.94" from="249682388#0" to="150016538#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle37" depart="875.61" from="700236089" to="-1328552469" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle38" depart="899.27" from="-704995440#2" to="-254075878#4" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle39" depart="922.94" from="4099808#1" to="140097187#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle40" depart="946.60" from="53323929#1" to="700236095#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle41" depart="970.27" from="-150032770" to="-700236089" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle42" depart="993.93" from="4073212#0" to="140097187#2" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle43" depart="1017.60" from="-1408753525" to="140097189#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle44" depart="1041.26" from="-254075878#4" to="140097189#5" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle45" depart="1064.93" from="140097189#2" to="140097189#3" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle46" depart="1088.59" from="254075887" to="150016535#1" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle47" depart="1112.26" from="-254075878#1" to="140097189#4" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle48" depart="1135.92" from="-254075878#4" to="-704995440#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle49" depart="1159.59" from="-1120283293#1" to="-1408753525" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle50" depart="1183.25" from="700236095#0" to="140097189#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle51" depart="1206.92" from="4073212#1" to="150016535#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle52" depart="1230.58" from="53323929#0" to="140097189#2" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle53" depart="1254.25" from="-1201551427#2" to="-1201551427#2" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle54" depart="1277.91" from="1201551425#0" to="-1201551427#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle55" depart="1301.58" from="-1120283293#1" to="-254075878#0" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle56" depart="1325.24" from="140097187#1" to="1408753525" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle57" depart="1348.91" from="-1429110295" to="-254075878#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle58" depart="1372.57" from="254075878#0" to="-254075878#1" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+    <trip id="motorcycle59" depart="1396.24" from="53323929#1" to="140097187#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle60" depart="1419.90" from="53323929#1" to="53323929#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle61" depart="1443.57" from="-1420781784#0" to="1201551425#1" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle62" depart="1467.23" from="4099808#0" to="249682388#0" departLane="best" type="motorcycle_motorcycle"/>
+    <trip id="motorcycle63" depart="1490.90" from="700236089" to="-1328552469" departLane="best" type="motorcycle_motorcycle" departSpeed="max"/>
+</routes>

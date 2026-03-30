@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="pt_bus" vClass="bus" speedFactor="0.95" />
+    <vType id="pt_tram" vClass="tram" speedFactor="1.0" />
+    <vType id="pt_train" vClass="rail" />
+    <vType id="pt_subway" vClass="subway" />
+    <vType id="pt_light_rail" vClass="rail_urban" />
+    <vType id="pt_monorail" vClass="rail_urban" />
+    <vType id="pt_trolleybus" vClass="bus" speedFactor="0.95" />
+    <vType id="pt_minibus" vClass="bus" speedFactor="0.95" />
+    <vType id="pt_share_taxi" vClass="taxi" speedFactor="0.95" />
+    <vType id="pt_aerialway" vClass="cable_car" length="2.5" width="2" personCapacity="4" />
+    <vType id="pt_ferry" vClass="ship" />
+    <trip id="0_bus_RH:0" type="pt_bus" depart="3.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="1_bus_GB:0" type="pt_bus" depart="15.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="2_bus_MO1:0" type="pt_bus" depart="15.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="3_bus_672:0" type="pt_bus" depart="17.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="4_bus_672:1" type="pt_bus" depart="27.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="5_bus_672:2" type="pt_bus" depart="47.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="6_bus_672:3" type="pt_bus" depart="52.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="7_bus_673:0" type="pt_bus" depart="55.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="8_bus_673:1" type="pt_bus" depart="58.0" departLane="best" from="-1420781784#1" to="140097189#5">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="9_bus_673:2" type="pt_bus" depart="60.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="10_bus_673:3" type="pt_bus" depart="93.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="11_bus_671:0" type="pt_bus" depart="119.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="12_bus_671:1" type="pt_bus" depart="125.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="13_bus_WE1:0" type="pt_bus" depart="131.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="14_bus_WE1:1" type="pt_bus" depart="132.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="15_bus_WE2:0" type="pt_bus" depart="133.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="16_bus_X14:0" type="pt_bus" depart="136.0" departLane="best" from="254075887" to="254075887">
+        <stop busStop="8225486152" duration="30" />  
+    </trip>
+    <trip id="17_bus_X14:1" type="pt_bus" depart="139.0" departLane="best" from="254075887" to="-254075878#0">
+        <stop busStop="8225486152" duration="30" />  
+        <stop busStop="8224276165" duration="30" />  
+    </trip>
+    <trip id="18_bus_X69:0" type="pt_bus" depart="160.0" departLane="best" from="53323929#0" to="249682388#2">
+        <stop busStop="8225486150" duration="30" />  
+        <stop busStop="7542261742" duration="30" />  
+    </trip>
+    <trip id="19_bus_671:2" type="pt_bus" depart="165.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="20_bus_MO1:1" type="pt_bus" depart="166.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="21_bus_K:0" type="pt_bus" depart="173.0" departLane="best" from="-1201551424#1" to="-700236089">
+        <stop busStop="11141277926" duration="30" />  
+        <stop busStop="-2614084265" duration="30" />  
+    </trip>
+    <trip id="22_bus_H:0" type="pt_bus" depart="201.0" departLane="best" from="-1328552467" to="-700236089">
+        <stop busStop="-2614084265" duration="30" />  
+    </trip>
+    <trip id="23_bus_K:1" type="pt_bus" depart="204.0" departLane="best" from="700236089" to="1201551432">
+        <stop busStop="1629692345" duration="30" />  
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="25_bus_n71:0" type="pt_bus" depart="222.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="26_bus_DG:0" type="pt_bus" depart="227.0" departLane="best" from="254075887" to="-254075878#0">
+        <stop busStop="8225486154" duration="30" />  
+    </trip>
+    <trip id="27_bus_L:0" type="pt_bus" depart="253.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="28_bus_WE1:2" type="pt_bus" depart="303.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="29_bus_X74:0" type="pt_bus" depart="321.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="30_bus_WE2:1" type="pt_bus" depart="326.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="31_bus_673:4" type="pt_bus" depart="331.0" departLane="best" from="-1420781784#1" to="140097189#5">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="32_bus_RH:1" type="pt_bus" depart="346.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="33_bus_X71:0" type="pt_bus" depart="353.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486154" duration="30" />  
+    </trip>
+    <trip id="34_bus_GB:1" type="pt_bus" depart="362.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="35_bus_X78:0" type="pt_bus" depart="371.0" departLane="best" from="-1420781784#0" to="-1420781784#0">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="36_bus_X78:1" type="pt_bus" depart="381.0" departLane="best" from="-1420781784#0" to="-1420781784#0">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="37_bus_X78:2" type="pt_bus" depart="383.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="38_bus_X78:3" type="pt_bus" depart="389.0" departLane="best" from="254075887" to="1120283293#0">
+        <stop busStop="8225486153" duration="30" />  
+    </trip>
+    <trip id="39_bus_X15:0" type="pt_bus" depart="406.0" departLane="best" from="254075887" to="-254075878#0">
+        <stop busStop="8225486152" duration="30" />  
+        <stop busStop="8224276165" duration="30" />  
+    </trip>
+    <trip id="40_bus_X15:1" type="pt_bus" depart="418.0" departLane="best" from="254075887" to="254075887">
+        <stop busStop="8225486152" duration="30" />  
+        <stop busStop="8224276165" duration="30" />  
+    </trip>
+    <trip id="41_bus_671:3" type="pt_bus" depart="422.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="42_bus_671:4" type="pt_bus" depart="437.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="43_bus_671:5" type="pt_bus" depart="441.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="44_bus_K:2" type="pt_bus" depart="483.0" departLane="best" from="-1201551424#1" to="-700236089">
+        <stop busStop="11141277926" duration="30" />  
+        <stop busStop="-2614084265" duration="30" />  
+    </trip>
+    <trip id="45_bus_K:3" type="pt_bus" depart="484.0" departLane="best" from="700236089" to="1201551432">
+        <stop busStop="1629692345" duration="30" />  
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="46_bus_AIR:0" type="pt_bus" depart="485.0" departLane="best" from="53323929#0" to="-1201551428">
+        <stop busStop="-747697290" duration="30" />  
+    </trip>
+    <trip id="47_bus_L:1" type="pt_bus" depart="497.0" departLane="best" from="-1420781784#1" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="48_bus_678:0" type="pt_bus" depart="508.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="49_bus_672:4" type="pt_bus" depart="517.0" departLane="best" from="-1201551424#1" to="1420781784#1">
+        <stop busStop="11141277926" duration="30" />  
+    </trip>
+    <trip id="50_bus_n71:1" type="pt_bus" depart="535.0" departLane="best" from="254075887" to="1201551432">
+        <stop busStop="-448660060" duration="30" />  
+    </trip>
+    <trip id="51_bus_NHX:0" type="pt_bus" depart="574.0" departLane="best" from="-1420781784#1" to="249682388#2">
+        <stop busStop="-448660060" duration="30" />  
+        <stop busStop="7542261742" duration="30" />  
+        <stop busStop="8225486150" duration="30" />  
+    </trip>
+    <trip id="52_bus_NHX:1" type="pt_bus" depart="583.0" departLane="best" from="249682388#2" to="1120283293#0">
+        <stop busStop="8225486150" duration="30" />  
+        <stop busStop="7542261742@7392171" duration="30" />  
+    </trip>
+</routes>

@@ -1,0 +1,1334 @@
+2026-03-20 16:17:47,438 [INFO] main: Config: {
+  "video_source": 0,
+  "model": "yolov8n.pt",
+  "confidence": 0.45,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 16:17:50,068 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 16:17:54,111 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 16:17:55,430 [INFO] video_capture: Video source opened: 640x480 @ 30.0fps | source=0
+2026-03-20 16:17:55,431 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 16:20:20,455 [INFO] main: Shutting down pipeline…
+2026-03-20 16:20:20,496 [INFO] main: Pipeline stopped.
+2026-03-20 16:20:20,497 [INFO] main: Capture stats: {'frame_count': 3331, 'dropped_frames': 305, 'current_fps': 22.31, 'is_running': True}
+2026-03-20 16:20:20,856 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 16:36:57,012 [INFO] main: Config: {
+  "video_source": 0,
+  "model": "yolov8n.pt",
+  "confidence": 0.45,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 16:36:58,928 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 16:36:59,120 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 16:37:00,187 [INFO] video_capture: Video source opened: 640x480 @ 30.0fps | source=0
+2026-03-20 16:37:00,188 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 16:41:45,344 [WARNING] video_capture: Frame read failed – source may have ended.
+2026-03-20 16:41:50,006 [ERROR] main: Backend send error: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=3)
+2026-03-20 16:41:51,018 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:52,121 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:53,228 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:54,334 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:55,440 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:56,545 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:57,653 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:58,759 [WARNING] main: No frame received – waiting...
+2026-03-20 16:41:59,867 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:00,970 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:02,074 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:03,182 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:04,295 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:05,397 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:06,501 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:07,609 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:08,720 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:09,825 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:10,929 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:12,046 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:13,151 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:14,259 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:15,363 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:16,469 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:17,577 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:18,684 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:19,791 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:20,897 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:22,006 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:23,109 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:24,217 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:25,328 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:26,433 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:27,543 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:28,646 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:29,752 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:30,865 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:31,971 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:33,079 [WARNING] main: No frame received – waiting...
+2026-03-20 16:42:33,712 [INFO] main: Shutting down pipeline…
+2026-03-20 16:42:33,714 [INFO] main: Pipeline stopped.
+2026-03-20 16:42:33,715 [INFO] main: Capture stats: {'frame_count': 5249, 'dropped_frames': 3099, 'current_fps': 20.83, 'is_running': False}
+2026-03-20 16:42:33,729 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 16:42:42,980 [INFO] main: Config: {
+  "video_source": 0,
+  "model": "yolov8n.pt",
+  "confidence": 0.45,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 16:42:44,965 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 16:42:45,161 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 16:42:46,180 [INFO] video_capture: Video source opened: 640x480 @ 30.0fps | source=0
+2026-03-20 16:42:46,180 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 16:44:12,302 [INFO] main: Shutting down pipeline…
+2026-03-20 16:44:12,303 [INFO] main: Pipeline stopped.
+2026-03-20 16:44:12,303 [INFO] main: Capture stats: {'frame_count': 1884, 'dropped_frames': 590, 'current_fps': 23.45, 'is_running': True}
+2026-03-20 16:44:12,662 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 17:06:44,133 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:06:44,133 [INFO] main: Config: {
+  "video_source": 0,
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:06:45,975 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:06:46,165 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:06:47,237 [INFO] video_capture: Video source opened: 640x480 @ 30.0fps | source=0
+2026-03-20 17:06:47,237 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 17:07:03,396 [ERROR] main: Backend send error: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=3)
+2026-03-20 17:07:06,649 [ERROR] main: Backend send error: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=3)
+2026-03-20 17:07:57,388 [INFO] main: Shutting down pipeline…
+2026-03-20 17:07:57,389 [INFO] main: Pipeline stopped.
+2026-03-20 17:07:57,390 [INFO] main: Capture stats: {'frame_count': 1493, 'dropped_frames': 633, 'current_fps': 23.47, 'is_running': True}
+2026-03-20 17:07:57,710 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 17:15:11,607 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:15:11,607 [INFO] main: Config: {
+  "video_source": 0,
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:15:13,887 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:15:14,143 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:15:17,325 [INFO] video_capture: Video source opened: 640x480 @ 30.0fps | source=0
+2026-03-20 17:15:17,327 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 17:17:46,674 [INFO] main: Shutting down pipeline…
+2026-03-20 17:17:46,676 [INFO] main: Pipeline stopped.
+2026-03-20 17:17:46,676 [INFO] main: Capture stats: {'frame_count': 3155, 'dropped_frames': 1283, 'current_fps': 23.5, 'is_running': True}
+2026-03-20 17:17:47,001 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 17:23:33,383 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:23:33,384 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\u000bideo_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:23:35,355 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:23:35,555 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:26:52,012 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:26:52,012 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\u000bideo_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:26:54,025 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:26:54,253 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:28:39,281 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:28:39,281 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:28:41,285 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:28:41,545 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:28:41,655 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Indian_Road_traffic.mp4
+2026-03-20 17:28:41,656 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 17:28:46,788 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-20 17:28:51,213 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-20 17:28:55,843 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-20 17:28:56,967 [WARNING] video_capture: Frame read failed – source may have ended.
+2026-03-20 17:28:59,992 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-20 17:29:01,006 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:02,119 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:03,226 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:04,338 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:05,446 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:06,557 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:07,665 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:08,776 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:09,879 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:10,992 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:12,109 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:13,217 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:14,325 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:15,433 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:16,542 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:17,653 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:18,760 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:19,871 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:20,977 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:22,084 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:23,189 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:24,295 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:25,409 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:26,513 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:27,620 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:28,726 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:29,836 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:30,941 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:32,052 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:33,160 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:34,271 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:35,377 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:36,485 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:37,586 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:38,695 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:39,806 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:40,926 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:42,033 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:43,143 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:44,253 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:45,361 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:46,485 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:47,594 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:48,704 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:49,815 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:50,922 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:52,027 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:53,146 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:54,254 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:55,368 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:56,482 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:57,588 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:58,697 [WARNING] main: No frame received – waiting...
+2026-03-20 17:29:59,804 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:00,911 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:02,030 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:03,134 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:04,243 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:05,356 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:06,466 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:07,575 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:08,689 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:09,795 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:10,908 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:12,014 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:13,126 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:14,243 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:15,353 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:16,460 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:17,563 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:18,671 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:19,784 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:20,898 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:22,008 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:23,114 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:24,228 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:25,337 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:26,450 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:27,554 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:28,663 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:29,771 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:30,879 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:31,988 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:33,094 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:34,201 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:35,309 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:36,417 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:37,526 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:38,635 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:39,739 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:40,846 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:41,952 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:43,059 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:44,181 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:45,286 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:46,396 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:47,505 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:48,611 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:49,718 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:50,827 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:51,932 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:53,039 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:54,145 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:55,252 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:56,355 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:57,461 [WARNING] main: No frame received – waiting...
+2026-03-20 17:30:57,594 [INFO] main: Shutting down pipeline…
+2026-03-20 17:30:57,597 [INFO] main: Pipeline stopped.
+2026-03-20 17:30:57,597 [INFO] main: Capture stats: {'frame_count': 336, 'dropped_frames': 304, 'current_fps': 22.65, 'is_running': False}
+2026-03-20 17:30:57,617 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 17:33:56,662 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:33:56,663 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:33:58,918 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:33:59,144 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:33:59,168 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Indian_Road_traffic.mp4
+2026-03-20 17:33:59,169 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 17:34:15,488 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:34:31,517 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:34:46,803 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:35:01,158 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:35:15,527 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:35:29,874 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:35:44,228 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:35:58,572 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:36:12,907 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:36:27,250 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:36:41,588 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:36:55,927 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:37:10,262 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:37:24,605 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:37:38,950 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:37:53,297 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:38:07,643 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:38:21,983 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:38:36,333 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:38:50,678 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:39:01,786 [INFO] main: Shutting down pipeline…
+2026-03-20 17:39:01,787 [INFO] main: Pipeline stopped.
+2026-03-20 17:39:01,788 [INFO] main: Capture stats: {'frame_count': 6980, 'dropped_frames': 383, 'current_fps': 23.37, 'is_running': True}
+2026-03-20 17:39:01,813 [INFO] video_capture: VideoCapture stopped.
+2026-03-20 17:49:42,414 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-20 17:49:42,415 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-20 17:49:44,944 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-20 17:49:45,265 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-20 17:49:45,327 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Indian_Road_traffic.mp4
+2026-03-20 17:49:45,327 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-20 17:50:00,222 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:50:15,136 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:50:31,454 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:50:47,692 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:51:04,000 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:51:20,205 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:51:36,597 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:51:52,915 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-20 17:51:59,214 [INFO] main: Shutting down pipeline…
+2026-03-20 17:51:59,216 [INFO] main: Pipeline stopped.
+2026-03-20 17:51:59,217 [INFO] main: Capture stats: {'frame_count': 2822, 'dropped_frames': 1187, 'current_fps': 22.69, 'is_running': True}
+2026-03-20 17:51:59,252 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 13:19:03,372 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 13:19:03,374 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Indian_Road_traffic.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-21 13:19:09,631 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 13:19:10,208 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 13:19:10,383 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Indian_Road_traffic.mp4
+2026-03-21 13:19:10,385 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 13:19:15,365 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-21 13:19:19,627 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-21 13:19:23,932 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-21 13:19:26,891 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:19:41,893 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:19:57,052 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:20:15,552 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:20:34,685 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:20:53,824 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:21:13,188 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:21:32,063 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:21:50,317 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:22:09,013 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:22:27,901 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:22:49,630 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:23:09,826 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:23:30,779 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:23:52,734 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:24:13,499 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:24:30,142 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:24:44,928 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:24:59,658 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:25:15,452 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:25:30,439 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:25:45,057 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:25:59,799 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 13:26:14,074 [INFO] main: Shutting down pipeline…
+2026-03-21 13:26:14,080 [INFO] main: Pipeline stopped.
+2026-03-21 13:26:14,081 [INFO] main: Capture stats: {'frame_count': 8053, 'dropped_frames': 4463, 'current_fps': 23.17, 'is_running': True}
+2026-03-21 13:26:14,101 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 13:26:33,954 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 13:26:33,955 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Road_traffic_video.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25
+}
+2026-03-21 13:26:47,674 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 13:26:49,612 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 13:26:49,667 [INFO] video_capture: Video source opened: 640x360 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Road_traffic_video.mp4
+2026-03-21 13:26:49,669 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 13:28:20,590 [INFO] main: Shutting down pipeline…
+2026-03-21 13:28:20,592 [INFO] main: Pipeline stopped.
+2026-03-21 13:28:20,593 [INFO] main: Capture stats: {'frame_count': 2116, 'dropped_frames': 1544, 'current_fps': 24.42, 'is_running': True}
+2026-03-21 13:28:20,631 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 13:44:55,691 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 13:44:55,692 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Road_traffic_video.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 13:44:59,877 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 13:45:00,329 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 13:45:00,447 [INFO] video_capture: Video source opened: 640x360 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Road_traffic_video.mp4
+2026-03-21 13:45:00,448 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 13:55:42,936 [INFO] main: Shutting down pipeline…
+2026-03-21 13:55:42,981 [INFO] main: Pipeline stopped.
+2026-03-21 13:55:42,982 [INFO] main: Capture stats: {'frame_count': 15466, 'dropped_frames': 2450, 'current_fps': 24.13, 'is_running': True}
+2026-03-21 13:55:43,033 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 16:57:58,807 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 16:57:58,807 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Road_traffic_video.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 16:58:02,437 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 16:58:02,737 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 16:58:02,792 [INFO] video_capture: Video source opened: 640x360 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Road_traffic_video.mp4
+2026-03-21 16:58:02,792 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 17:00:02,280 [INFO] main: Shutting down pipeline…
+2026-03-21 17:00:02,292 [INFO] main: Pipeline stopped.
+2026-03-21 17:00:02,293 [INFO] main: Capture stats: {'frame_count': 2910, 'dropped_frames': 538, 'current_fps': 24.51, 'is_running': True}
+2026-03-21 17:00:02,337 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 17:12:50,881 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 17:12:50,882 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\Road_traffic_video.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 17:12:54,746 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 17:12:54,965 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 17:12:54,981 [INFO] video_capture: Video source opened: 640x360 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\Road_traffic_video.mp4
+2026-03-21 17:12:54,982 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 17:44:55,301 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 17:44:55,301 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 17:45:05,089 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 17:45:05,564 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 17:45:06,530 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 17:45:06,532 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 17:45:10,979 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-21 17:45:22,043 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:45:53,950 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:46:31,821 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:46:54,741 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:47:09,308 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:47:23,857 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:47:38,431 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:47:53,046 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:48:12,176 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:48:28,332 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:48:43,055 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:48:57,853 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:49:12,716 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:49:27,538 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:49:42,309 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:50:02,129 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:50:23,006 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:50:31,261 [INFO] main: Shutting down pipeline…
+2026-03-21 17:50:31,263 [INFO] main: Pipeline stopped.
+2026-03-21 17:50:31,264 [INFO] main: Capture stats: {'frame_count': 5898, 'dropped_frames': 1642, 'current_fps': 22.4, 'is_running': True}
+2026-03-21 17:50:31,283 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 17:50:47,704 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 17:50:47,704 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 17:50:51,322 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 17:50:51,636 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 17:50:51,670 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 17:50:51,671 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 17:51:10,505 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:51:23,657 [INFO] main: Shutting down pipeline…
+2026-03-21 17:51:23,658 [INFO] main: Pipeline stopped.
+2026-03-21 17:51:23,659 [INFO] main: Capture stats: {'frame_count': 590, 'dropped_frames': 297, 'current_fps': 23.11, 'is_running': True}
+2026-03-21 17:51:23,704 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 17:52:54,468 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 17:52:54,469 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 17:53:04,387 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 17:53:05,954 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 17:53:06,116 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 17:53:06,118 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 17:53:23,501 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:53:40,521 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:53:57,953 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:54:15,606 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:54:32,892 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:54:50,139 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:55:07,412 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:55:24,573 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 17:55:38,656 [INFO] main: Shutting down pipeline…
+2026-03-21 17:55:38,658 [INFO] main: Pipeline stopped.
+2026-03-21 17:55:38,658 [INFO] main: Capture stats: {'frame_count': 2963, 'dropped_frames': 1827, 'current_fps': 22.9, 'is_running': True}
+2026-03-21 17:55:38,707 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:00:27,303 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:00:27,304 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:00:42,522 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:00:44,395 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:00:44,559 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:00:44,564 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:01:01,646 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:01:16,462 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:01:29,810 [INFO] main: Shutting down pipeline…
+2026-03-21 18:01:29,813 [INFO] main: Pipeline stopped.
+2026-03-21 18:01:29,814 [INFO] main: Capture stats: {'frame_count': 971, 'dropped_frames': 128, 'current_fps': 23.01, 'is_running': True}
+2026-03-21 18:01:29,830 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:01:39,559 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:01:39,560 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:01:47,412 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:01:49,128 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:01:49,261 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:01:49,279 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:02:07,334 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:02:22,393 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:02:36,997 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:02:51,594 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:03:06,193 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:03:20,782 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:03:35,379 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:03:49,988 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:04:04,597 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:04:19,191 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:04:33,792 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:04:48,983 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:05:03,601 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:05:18,426 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:05:33,194 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:05:47,862 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:06:02,545 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:06:17,355 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:06:34,766 [INFO] main: Shutting down pipeline…
+2026-03-21 18:06:34,768 [INFO] main: Pipeline stopped.
+2026-03-21 18:06:34,768 [INFO] main: Capture stats: {'frame_count': 6371, 'dropped_frames': 399, 'current_fps': 22.28, 'is_running': True}
+2026-03-21 18:06:34,808 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:07:02,978 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:07:02,980 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:07:06,375 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:07:06,719 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:07:06,794 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:07:06,795 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:07:23,958 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:07:41,395 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:07:56,077 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:08:10,694 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:08:25,562 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:08:42,798 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:09:01,778 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:09:13,101 [INFO] main: Shutting down pipeline…
+2026-03-21 18:09:13,103 [INFO] main: Pipeline stopped.
+2026-03-21 18:09:13,104 [INFO] main: Capture stats: {'frame_count': 2570, 'dropped_frames': 762, 'current_fps': 22.72, 'is_running': True}
+2026-03-21 18:09:13,122 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:09:13,129 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:09:13,129 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:09:13,129 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:09:13,335 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:09:13,362 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:09:13,363 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:09:17,289 [INFO] main: Shutting down pipeline…
+2026-03-21 18:09:17,290 [INFO] main: Pipeline stopped.
+2026-03-21 18:09:17,290 [INFO] main: Capture stats: {'frame_count': 90, 'dropped_frames': 0, 'current_fps': 23.12, 'is_running': True}
+2026-03-21 18:09:17,333 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:17:07,068 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:17:07,069 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:17:10,442 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:17:10,744 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:17:10,774 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:17:10,775 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:17:25,849 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:17:44,759 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:18:02,467 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:18:17,384 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:18:32,229 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:18:47,133 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:19:02,113 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:19:17,071 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:19:31,683 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:19:46,264 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:20:00,852 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:20:15,423 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:20:29,985 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:20:44,565 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:20:59,135 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:21:13,705 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:21:28,271 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:21:42,853 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:21:57,433 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:22:12,002 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:22:26,574 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:22:41,137 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:22:55,714 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:23:10,371 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:23:24,957 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:23:39,562 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:23:54,882 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:24:11,988 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:24:29,193 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:24:46,446 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:25:05,135 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:25:19,931 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:25:34,508 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:25:49,174 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:26:03,853 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:26:17,368 [INFO] main: Shutting down pipeline…
+2026-03-21 18:26:17,370 [INFO] main: Pipeline stopped.
+2026-03-21 18:26:17,370 [INFO] main: Capture stats: {'frame_count': 12070, 'dropped_frames': 1424, 'current_fps': 22.9, 'is_running': True}
+2026-03-21 18:26:17,389 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:26:17,395 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:26:17,395 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:26:17,395 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:26:17,603 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:26:17,628 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:26:17,629 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:26:20,192 [INFO] main: Shutting down pipeline…
+2026-03-21 18:26:20,193 [INFO] main: Pipeline stopped.
+2026-03-21 18:26:20,193 [INFO] main: Capture stats: {'frame_count': 58, 'dropped_frames': 0, 'current_fps': 22.08, 'is_running': True}
+2026-03-21 18:26:20,242 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:27:09,606 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:27:09,606 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:27:12,758 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:27:13,050 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:27:13,080 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:27:13,081 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:27:27,654 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:27:42,221 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:27:56,802 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:27:56,814 [INFO] main: Shutting down pipeline…
+2026-03-21 18:27:56,816 [INFO] main: Pipeline stopped.
+2026-03-21 18:27:56,816 [INFO] main: Capture stats: {'frame_count': 1008, 'dropped_frames': 1, 'current_fps': 23.18, 'is_running': True}
+2026-03-21 18:27:56,874 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:34:20,787 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:34:20,788 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:34:23,826 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:34:24,209 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:34:24,245 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:34:24,246 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:34:40,237 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:34:57,394 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:35:11,998 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:35:26,558 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:35:42,334 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:36:01,405 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:36:17,556 [INFO] main: Shutting down pipeline…
+2026-03-21 18:36:17,558 [INFO] main: Pipeline stopped.
+2026-03-21 18:36:17,558 [INFO] main: Capture stats: {'frame_count': 2347, 'dropped_frames': 774, 'current_fps': 23.05, 'is_running': True}
+2026-03-21 18:36:17,572 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:38:19,970 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:38:19,970 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:38:26,380 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:38:28,070 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:38:28,196 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:38:28,200 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:38:29,239 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1875 green=12s emergency=False
+2026-03-21 18:38:30,229 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1673 green=13s emergency=False
+2026-03-21 18:38:31,521 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1864 green=12s emergency=False
+2026-03-21 18:38:32,660 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2034 green=13s emergency=False
+2026-03-21 18:38:33,664 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2062 green=14s emergency=False
+2026-03-21 18:38:35,311 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1974 green=13s emergency=False
+2026-03-21 18:38:36,618 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2026 green=13s emergency=False
+2026-03-21 18:38:37,965 [INFO] main: [AI] [J1] Sent -> total=13 density=0.2326 green=15s emergency=False
+2026-03-21 18:38:39,277 [INFO] main: [AI] [J1] Sent -> total=8 density=0.189 green=14s emergency=False
+2026-03-21 18:38:40,621 [INFO] main: [AI] [J1] Sent -> total=4 density=0.1938 green=14s emergency=False
+2026-03-21 18:38:41,914 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2624 green=15s emergency=False
+2026-03-21 18:38:43,325 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2375 green=16s emergency=False
+2026-03-21 18:38:44,698 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2221 green=17s emergency=False
+2026-03-21 18:38:45,765 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:38:46,145 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2392 green=18s emergency=False
+2026-03-21 18:38:47,419 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1783 green=14s emergency=False
+2026-03-21 18:38:48,771 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1658 green=12s emergency=False
+2026-03-21 18:38:50,051 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1898 green=13s emergency=False
+2026-03-21 18:38:51,568 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1764 green=13s emergency=False
+2026-03-21 18:38:52,868 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1601 green=13s emergency=False
+2026-03-21 18:38:54,115 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1957 green=14s emergency=False
+2026-03-21 18:38:55,486 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2185 green=15s emergency=False
+2026-03-21 18:38:56,829 [INFO] main: [AI] [J1] Sent -> total=8 density=0.213 green=15s emergency=False
+2026-03-21 18:38:57,843 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2243 green=15s emergency=False
+2026-03-21 18:38:58,843 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2768 green=15s emergency=False
+2026-03-21 18:39:00,596 [INFO] main: [AI] [J1] Sent -> total=7 density=0.262 green=16s emergency=False
+2026-03-21 18:39:01,922 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2253 green=17s emergency=False
+2026-03-21 18:39:03,116 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:39:03,414 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2565 green=19s emergency=False
+2026-03-21 18:39:04,632 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1895 green=14s emergency=False
+2026-03-21 18:39:05,952 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1527 green=12s emergency=False
+2026-03-21 18:39:06,954 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1749 green=13s emergency=False
+2026-03-21 18:39:08,273 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1749 green=12s emergency=False
+2026-03-21 18:39:09,631 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1952 green=13s emergency=False
+2026-03-21 18:39:10,963 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1916 green=14s emergency=False
+2026-03-21 18:39:12,264 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2177 green=14s emergency=False
+2026-03-21 18:39:13,264 [INFO] main: [AI] [J1] Sent -> total=6 density=0.214 green=15s emergency=False
+2026-03-21 18:39:14,538 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2168 green=15s emergency=False
+2026-03-21 18:39:15,843 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2224 green=14s emergency=False
+2026-03-21 18:39:17,192 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2666 green=15s emergency=False
+2026-03-21 18:39:18,585 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2444 green=17s emergency=False
+2026-03-21 18:39:19,748 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2217 green=17s emergency=False
+2026-03-21 18:39:20,757 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:39:21,243 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2401 green=18s emergency=False
+2026-03-21 18:39:22,503 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1891 green=14s emergency=False
+2026-03-21 18:39:23,862 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1923 green=13s emergency=False
+2026-03-21 18:39:25,186 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2079 green=14s emergency=False
+2026-03-21 18:39:26,488 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2093 green=13s emergency=False
+2026-03-21 18:39:28,593 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1802 green=13s emergency=False
+2026-03-21 18:39:29,912 [INFO] main: [AI] [J1] Sent -> total=11 density=0.1999 green=14s emergency=False
+2026-03-21 18:39:31,228 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1612 green=14s emergency=False
+2026-03-21 18:39:32,329 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2058 green=15s emergency=False
+2026-03-21 18:39:33,348 [INFO] main: [AI] [J1] Sent -> total=9 density=0.29 green=15s emergency=False
+2026-03-21 18:39:34,435 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2789 green=17s emergency=False
+2026-03-21 18:39:35,537 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2297 green=18s emergency=False
+2026-03-21 18:39:36,573 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2193 green=18s emergency=False
+2026-03-21 18:39:37,290 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:39:37,670 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2005 green=15s emergency=False
+2026-03-21 18:39:38,710 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1427 green=12s emergency=False
+2026-03-21 18:39:39,762 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1963 green=12s emergency=False
+2026-03-21 18:39:40,774 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1896 green=13s emergency=False
+2026-03-21 18:39:41,822 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2148 green=14s emergency=False
+2026-03-21 18:39:42,854 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1707 green=13s emergency=False
+2026-03-21 18:39:43,900 [INFO] main: [AI] [J1] Sent -> total=11 density=0.215 green=13s emergency=False
+2026-03-21 18:39:44,934 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2429 green=15s emergency=False
+2026-03-21 18:39:45,962 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1667 green=14s emergency=False
+2026-03-21 18:39:51,078 [WARNING] main: Backend unreachable – skipping this update.
+2026-03-21 18:39:52,031 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:39:53,218 [INFO] main: Shutting down pipeline…
+2026-03-21 18:39:53,220 [INFO] main: Pipeline stopped.
+2026-03-21 18:39:53,220 [INFO] main: Capture stats: {'frame_count': 1706, 'dropped_frames': 954, 'current_fps': 22.4, 'is_running': True}
+2026-03-21 18:39:53,263 [INFO] video_capture: VideoCapture stopped.
+2026-03-21 18:39:53,276 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:39:53,276 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:39:53,277 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:39:59,547 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:39:59,547 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-21 18:40:02,588 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:40:02,892 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-21 18:40:02,923 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-21 18:40:02,924 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:40:05,526 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1616 green=13s emergency=False
+2026-03-21 18:40:05,611 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1694 green=12s emergency=False
+2026-03-21 18:40:06,627 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1847 green=14s emergency=False
+2026-03-21 18:40:07,671 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2083 green=14s emergency=False
+2026-03-21 18:40:08,710 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1694 green=13s emergency=False
+2026-03-21 18:40:09,803 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2267 green=14s emergency=False
+2026-03-21 18:40:10,848 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2474 green=16s emergency=False
+2026-03-21 18:40:11,896 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1849 green=16s emergency=False
+2026-03-21 18:40:12,943 [INFO] main: [AI] [J1] Sent -> total=4 density=0.1881 green=14s emergency=False
+2026-03-21 18:40:13,978 [INFO] main: [AI] [J1] Sent -> total=8 density=0.281 green=16s emergency=False
+2026-03-21 18:40:15,197 [INFO] main: [AI] [J1] Sent -> total=7 density=0.263 green=17s emergency=False
+2026-03-21 18:40:16,231 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2039 green=17s emergency=False
+2026-03-21 18:40:17,259 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2331 green=18s emergency=False
+2026-03-21 18:40:17,713 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:40:18,346 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1658 green=13s emergency=False
+2026-03-21 18:40:19,387 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1389 green=11s emergency=False
+2026-03-21 18:40:20,459 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1993 green=12s emergency=False
+2026-03-21 18:40:21,482 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1851 green=14s emergency=False
+2026-03-21 18:40:22,530 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1945 green=13s emergency=False
+2026-03-21 18:40:23,552 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1601 green=13s emergency=False
+2026-03-21 18:40:24,623 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2051 green=14s emergency=False
+2026-03-21 18:40:25,648 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2596 green=17s emergency=False
+2026-03-21 18:40:27,334 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1691 green=15s emergency=False
+2026-03-21 18:40:27,810 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2157 green=15s emergency=False
+2026-03-21 18:40:28,840 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2945 green=16s emergency=False
+2026-03-21 18:40:29,881 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2316 green=16s emergency=False
+2026-03-21 18:40:30,916 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2046 green=17s emergency=False
+2026-03-21 18:40:31,959 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2406 green=19s emergency=False
+2026-03-21 18:40:32,366 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:40:33,047 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1556 green=13s emergency=False
+2026-03-21 18:40:34,727 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1478 green=11s emergency=False
+2026-03-21 18:40:35,256 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1931 green=13s emergency=False
+2026-03-21 18:40:36,364 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1924 green=14s emergency=False
+2026-03-21 18:40:37,393 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1875 green=13s emergency=False
+2026-03-21 18:40:38,442 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1835 green=14s emergency=False
+2026-03-21 18:40:39,468 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2031 green=14s emergency=False
+2026-03-21 18:40:40,505 [INFO] main: [AI] [J1] Sent -> total=4 density=0.193 green=15s emergency=False
+2026-03-21 18:40:41,580 [INFO] main: [AI] [J1] Sent -> total=9 density=0.225 green=16s emergency=False
+2026-03-21 18:40:42,641 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2337 green=14s emergency=False
+2026-03-21 18:40:43,652 [INFO] main: [AI] [J1] Sent -> total=11 density=0.3079 green=16s emergency=False
+2026-03-21 18:40:44,685 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2334 green=17s emergency=False
+2026-03-21 18:40:45,743 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2107 green=17s emergency=False
+2026-03-21 18:40:46,788 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2434 green=19s emergency=False
+2026-03-21 18:40:47,055 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:40:47,886 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1576 green=13s emergency=False
+2026-03-21 18:40:48,933 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1485 green=11s emergency=False
+2026-03-21 18:40:50,292 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1918 green=12s emergency=False
+2026-03-21 18:40:51,843 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2063 green=13s emergency=False
+2026-03-21 18:40:52,953 [INFO] main: [AI] [J1] Sent -> total=5 density=0.19 green=13s emergency=False
+2026-03-21 18:40:54,003 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1696 green=13s emergency=False
+2026-03-21 18:40:55,126 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1697 green=14s emergency=False
+2026-03-21 18:40:56,311 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2054 green=14s emergency=False
+2026-03-21 18:40:57,429 [INFO] main: [AI] [J1] Sent -> total=8 density=0.191 green=15s emergency=False
+2026-03-21 18:40:58,839 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2307 green=16s emergency=False
+2026-03-21 18:41:00,245 [INFO] main: [AI] [J1] Sent -> total=10 density=0.281 green=16s emergency=False
+2026-03-21 18:41:01,442 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2306 green=16s emergency=False
+2026-03-21 18:41:02,660 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2029 green=16s emergency=False
+2026-03-21 18:41:03,733 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:41:03,846 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2431 green=18s emergency=False
+2026-03-21 18:41:05,013 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1822 green=15s emergency=False
+2026-03-21 18:41:06,175 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1517 green=12s emergency=False
+2026-03-21 18:41:07,383 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1865 green=13s emergency=False
+2026-03-21 18:41:08,573 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1838 green=14s emergency=False
+2026-03-21 18:41:09,783 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2284 green=14s emergency=False
+2026-03-21 18:41:11,085 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2056 green=14s emergency=False
+2026-03-21 18:41:12,298 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2221 green=14s emergency=False
+2026-03-21 18:41:13,487 [INFO] main: [AI] [J1] Sent -> total=4 density=0.2101 green=15s emergency=False
+2026-03-21 18:41:14,663 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2119 green=15s emergency=False
+2026-03-21 18:41:15,835 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2154 green=15s emergency=False
+2026-03-21 18:41:16,923 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2734 green=16s emergency=False
+2026-03-21 18:41:18,151 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2564 green=17s emergency=False
+2026-03-21 18:41:19,359 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2433 green=18s emergency=False
+2026-03-21 18:41:20,561 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2359 green=18s emergency=False
+2026-03-21 18:41:20,756 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:41:21,705 [INFO] main: [AI] [J1] Sent -> total=5 density=0.2129 green=16s emergency=False
+2026-03-21 18:41:22,829 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1656 green=13s emergency=False
+2026-03-21 18:41:23,989 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1842 green=12s emergency=False
+2026-03-21 18:41:25,184 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1976 green=13s emergency=False
+2026-03-21 18:41:26,352 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1892 green=13s emergency=False
+2026-03-21 18:41:27,544 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2069 green=13s emergency=False
+2026-03-21 18:41:28,746 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1946 green=13s emergency=False
+2026-03-21 18:41:29,913 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2178 green=14s emergency=False
+2026-03-21 18:41:31,019 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1681 green=14s emergency=False
+2026-03-21 18:41:32,100 [INFO] main: [AI] [J1] Sent -> total=5 density=0.201 green=15s emergency=False
+2026-03-21 18:41:33,274 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2559 green=15s emergency=False
+2026-03-21 18:41:34,481 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2808 green=16s emergency=False
+2026-03-21 18:41:35,719 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2424 green=17s emergency=False
+2026-03-21 18:41:36,844 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2348 green=18s emergency=False
+2026-03-21 18:41:37,750 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:41:38,046 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2509 green=19s emergency=False
+2026-03-21 18:41:39,279 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1951 green=14s emergency=False
+2026-03-21 18:41:40,479 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1583 green=12s emergency=False
+2026-03-21 18:41:41,558 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1807 green=12s emergency=False
+2026-03-21 18:41:42,818 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1941 green=13s emergency=False
+2026-03-21 18:41:44,183 [INFO] main: [AI] [J1] Sent -> total=7 density=0.204 green=13s emergency=False
+2026-03-21 18:41:45,319 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1723 green=13s emergency=False
+2026-03-21 18:41:46,538 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2114 green=14s emergency=False
+2026-03-21 18:41:47,656 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1566 green=14s emergency=False
+2026-03-21 18:41:48,701 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2083 green=15s emergency=False
+2026-03-21 18:41:49,721 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2755 green=15s emergency=False
+2026-03-21 18:41:50,778 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2896 green=17s emergency=False
+2026-03-21 18:41:51,804 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2382 green=18s emergency=False
+2026-03-21 18:41:52,877 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2247 green=17s emergency=False
+2026-03-21 18:41:53,741 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:41:53,958 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2437 green=17s emergency=False
+2026-03-21 18:41:54,990 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1497 green=12s emergency=False
+2026-03-21 18:41:56,060 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1777 green=12s emergency=False
+2026-03-21 18:41:57,108 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2205 green=14s emergency=False
+2026-03-21 18:41:58,145 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1991 green=14s emergency=False
+2026-03-21 18:41:59,187 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1832 green=12s emergency=False
+2026-03-21 18:42:00,221 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1874 green=13s emergency=False
+2026-03-21 18:42:01,256 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2324 green=14s emergency=False
+2026-03-21 18:42:02,302 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1583 green=14s emergency=False
+2026-03-21 18:42:03,383 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2124 green=15s emergency=False
+2026-03-21 18:42:04,419 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2904 green=15s emergency=False
+2026-03-21 18:42:05,461 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2789 green=17s emergency=False
+2026-03-21 18:42:06,501 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2264 green=18s emergency=False
+2026-03-21 18:42:07,534 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2167 green=17s emergency=False
+2026-03-21 18:42:08,373 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-21 18:42:08,639 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2167 green=16s emergency=False
+2026-03-21 18:42:09,678 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1503 green=13s emergency=False
+2026-03-21 18:42:10,712 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1787 green=11s emergency=False
+2026-03-21 18:42:11,265 [INFO] main: Shutting down pipeline…
+2026-03-21 18:42:11,267 [INFO] main: Pipeline stopped.
+2026-03-21 18:42:11,267 [INFO] main: Capture stats: {'frame_count': 2754, 'dropped_frames': 793, 'current_fps': 23.14, 'is_running': True}
+2026-03-21 18:42:11,311 [INFO] video_capture: VideoCapture stopped.
+2026-03-26 12:11:11,922 [INFO] main: [OK] MJPEG stream server successfully started at http://localhost:8765/feed
+2026-03-26 12:11:11,925 [INFO] main: Starting Smart Traffic AI Pipeline
+2026-03-26 12:11:11,926 [INFO] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction1.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 1,
+  "stream_port": 8765
+}
+2026-03-26 12:11:27,122 [INFO] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-26 12:11:29,485 [INFO] detection: YOLO model loaded and warmed up.
+2026-03-26 12:11:29,821 [INFO] video_capture: Video source opened: 1280x720 @ 25.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction1.mp4
+2026-03-26 12:11:29,826 [INFO] main: Video capture started. Press Ctrl+C to stop.
+2026-03-26 12:11:30,765 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1725 green=12s emergency=False
+2026-03-26 12:11:31,740 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1396 green=11s emergency=False
+2026-03-26 12:11:32,885 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1993 green=12s emergency=False
+2026-03-26 12:11:34,023 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1851 green=14s emergency=False
+2026-03-26 12:11:35,025 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2029 green=13s emergency=False
+2026-03-26 12:11:36,086 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1645 green=13s emergency=False
+2026-03-26 12:11:37,286 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1608 green=13s emergency=False
+2026-03-26 12:11:38,623 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2011 green=14s emergency=False
+2026-03-26 12:11:39,758 [INFO] main: [AI] [J1] Sent -> total=4 density=0.193 green=14s emergency=False
+2026-03-26 12:11:40,823 [INFO] main: [AI] [J1] Sent -> total=8 density=0.191 green=15s emergency=False
+2026-03-26 12:11:42,452 [INFO] main: [AI] [J1] Sent -> total=9 density=0.227 green=15s emergency=False
+2026-03-26 12:11:43,609 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2465 green=15s emergency=False
+2026-03-26 12:11:44,720 [INFO] main: [AI] [J1] Sent -> total=5 density=0.2195 green=16s emergency=False
+2026-03-26 12:11:45,748 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2436 green=18s emergency=False
+2026-03-26 12:11:47,277 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2344 green=18s emergency=False
+2026-03-26 12:11:47,568 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:11:48,739 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2266 green=17s emergency=False
+2026-03-26 12:11:49,855 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1864 green=15s emergency=False
+2026-03-26 12:11:50,952 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1663 green=13s emergency=False
+2026-03-26 12:11:51,994 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1846 green=13s emergency=False
+2026-03-26 12:11:53,742 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1919 green=14s emergency=False
+2026-03-26 12:11:54,925 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1908 green=13s emergency=False
+2026-03-26 12:11:56,014 [INFO] main: [AI] [J1] Sent -> total=6 density=0.179 green=13s emergency=False
+2026-03-26 12:11:59,282 [INFO] main: [AI] [J1] Sent -> total=10 density=0.222 green=14s emergency=False
+2026-03-26 12:12:00,822 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2258 green=15s emergency=False
+2026-03-26 12:12:02,003 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2449 green=14s emergency=False
+2026-03-26 12:12:03,154 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2793 green=15s emergency=False
+2026-03-26 12:12:04,410 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2558 green=16s emergency=False
+2026-03-26 12:12:05,547 [INFO] main: [AI] [J1] Sent -> total=5 density=0.2217 green=16s emergency=False
+2026-03-26 12:12:06,868 [INFO] main: [AI] [J1] Sent -> total=10 density=0.2437 green=18s emergency=False
+2026-03-26 12:12:07,090 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:12:07,998 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2543 green=17s emergency=False
+2026-03-26 12:12:09,154 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2 green=15s emergency=False
+2026-03-26 12:12:10,277 [INFO] main: [AI] [J1] Sent -> total=7 density=0.173 green=13s emergency=False
+2026-03-26 12:12:11,710 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1729 green=12s emergency=False
+2026-03-26 12:12:12,794 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1837 green=13s emergency=False
+2026-03-26 12:12:14,090 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1924 green=13s emergency=False
+2026-03-26 12:12:15,387 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1708 green=13s emergency=False
+2026-03-26 12:12:16,585 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1684 green=13s emergency=False
+2026-03-26 12:12:17,713 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1935 green=14s emergency=False
+2026-03-26 12:12:18,800 [INFO] main: [AI] [J1] Sent -> total=7 density=0.189 green=14s emergency=False
+2026-03-26 12:12:19,955 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2119 green=15s emergency=False
+2026-03-26 12:12:21,074 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2744 green=15s emergency=False
+2026-03-26 12:12:22,641 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2828 green=17s emergency=False
+2026-03-26 12:12:23,765 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2608 green=18s emergency=False
+2026-03-26 12:12:24,987 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2448 green=17s emergency=False
+2026-03-26 12:12:25,790 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:12:26,090 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2677 green=18s emergency=False
+2026-03-26 12:12:27,632 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1881 green=14s emergency=False
+2026-03-26 12:12:28,757 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1687 green=12s emergency=False
+2026-03-26 12:12:29,836 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1752 green=12s emergency=False
+2026-03-26 12:12:30,960 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1729 green=13s emergency=False
+2026-03-26 12:12:32,583 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1892 green=13s emergency=False
+2026-03-26 12:12:33,609 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1898 green=13s emergency=False
+2026-03-26 12:12:35,095 [INFO] main: [AI] [J1] Sent -> total=6 density=0.18 green=13s emergency=False
+2026-03-26 12:12:36,227 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2105 green=15s emergency=False
+2026-03-26 12:12:37,654 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1921 green=15s emergency=False
+2026-03-26 12:12:38,861 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2232 green=15s emergency=False
+2026-03-26 12:12:40,086 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2474 green=15s emergency=False
+2026-03-26 12:12:41,325 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2349 green=16s emergency=False
+2026-03-26 12:12:42,387 [INFO] main: [AI] [J1] Sent -> total=4 density=0.2013 green=16s emergency=False
+2026-03-26 12:12:43,444 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2037 green=17s emergency=False
+2026-03-26 12:12:43,902 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:12:44,776 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2063 green=16s emergency=False
+2026-03-26 12:12:46,129 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1585 green=14s emergency=False
+2026-03-26 12:12:47,737 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1729 green=12s emergency=False
+2026-03-26 12:12:48,833 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1676 green=13s emergency=False
+2026-03-26 12:12:49,991 [INFO] main: [AI] [J1] Sent -> total=9 density=0.1887 green=13s emergency=False
+2026-03-26 12:12:51,163 [INFO] main: [AI] [J1] Sent -> total=5 density=0.1741 green=13s emergency=False
+2026-03-26 12:12:52,247 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1682 green=13s emergency=False
+2026-03-26 12:12:53,459 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1799 green=13s emergency=False
+2026-03-26 12:12:54,642 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2104 green=15s emergency=False
+2026-03-26 12:12:55,934 [INFO] main: [AI] [J1] Sent -> total=7 density=0.192 green=16s emergency=False
+2026-03-26 12:12:56,999 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2036 green=15s emergency=False
+2026-03-26 12:12:58,643 [INFO] main: [AI] [J1] Sent -> total=11 density=0.277 green=16s emergency=False
+2026-03-26 12:12:59,828 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2546 green=16s emergency=False
+2026-03-26 12:13:01,110 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2399 green=17s emergency=False
+2026-03-26 12:13:02,351 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:13:02,673 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2397 green=18s emergency=False
+2026-03-26 12:13:03,713 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1929 green=15s emergency=False
+2026-03-26 12:13:04,917 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1736 green=13s emergency=False
+2026-03-26 12:13:06,050 [INFO] main: [AI] [J1] Sent -> total=10 density=0.1905 green=12s emergency=False
+2026-03-26 12:13:07,256 [INFO] main: [AI] [J1] Sent -> total=7 density=0.182 green=12s emergency=False
+2026-03-26 12:13:08,798 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1951 green=13s emergency=False
+2026-03-26 12:13:10,417 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1715 green=13s emergency=False
+2026-03-26 12:13:11,923 [INFO] main: [AI] [J1] Sent -> total=11 density=0.218 green=14s emergency=False
+2026-03-26 12:13:12,989 [INFO] main: [AI] [J1] Sent -> total=6 density=0.214 green=15s emergency=False
+2026-03-26 12:13:14,103 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2013 green=15s emergency=False
+2026-03-26 12:13:15,312 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1849 green=16s emergency=False
+2026-03-26 12:13:16,386 [INFO] main: [AI] [J1] Sent -> total=9 density=0.245 green=15s emergency=False
+2026-03-26 12:13:17,945 [INFO] main: [AI] [J1] Sent -> total=5 density=0.2304 green=16s emergency=False
+2026-03-26 12:13:19,103 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2262 green=17s emergency=False
+2026-03-26 12:13:20,332 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2166 green=17s emergency=False
+2026-03-26 12:13:20,691 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:13:21,485 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2074 green=16s emergency=False
+2026-03-26 12:13:23,131 [INFO] main: [AI] [J1] Sent -> total=6 density=0.172 green=13s emergency=False
+2026-03-26 12:13:24,385 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1545 green=12s emergency=False
+2026-03-26 12:13:25,412 [INFO] main: [AI] [J1] Sent -> total=7 density=0.1803 green=13s emergency=False
+2026-03-26 12:13:26,827 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1867 green=13s emergency=False
+2026-03-26 12:13:27,853 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1882 green=13s emergency=False
+2026-03-26 12:13:28,981 [INFO] main: [AI] [J1] Sent -> total=6 density=0.1777 green=13s emergency=False
+2026-03-26 12:13:30,077 [INFO] main: [AI] [J1] Sent -> total=11 density=0.2168 green=14s emergency=False
+2026-03-26 12:13:31,104 [INFO] main: [AI] [J1] Sent -> total=6 density=0.2135 green=15s emergency=False
+2026-03-26 12:13:32,111 [INFO] main: [AI] [J1] Sent -> total=8 density=0.1973 green=14s emergency=False
+2026-03-26 12:13:33,210 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2159 green=15s emergency=False
+2026-03-26 12:13:34,443 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2614 green=15s emergency=False
+2026-03-26 12:13:35,896 [INFO] main: [AI] [J1] Sent -> total=7 density=0.265 green=16s emergency=False
+2026-03-26 12:13:37,093 [INFO] main: [AI] [J1] Sent -> total=9 density=0.2584 green=18s emergency=False
+2026-03-26 12:13:38,608 [INFO] main: [AI] [J1] Sent -> total=8 density=0.2466 green=18s emergency=False
+2026-03-26 12:13:38,997 [INFO] video_capture: Video file ended – looping back to start.
+2026-03-26 12:13:39,760 [INFO] main: [AI] [J1] Sent -> total=7 density=0.2221 green=16s emergency=False

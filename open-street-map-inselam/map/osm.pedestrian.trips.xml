@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09 16:08:05.304603 by Eclipse SUMO osmWebWizard.py v1_26_0+0000-fa7df22d7f1
+<configuration>
+    <net-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.net.xml.gz"/>
+    <additional-files value="C:\Users\Administrator\2026-03-09-16-06-41\osm_stops.add.xml,C:\Users\Administrator\2026-03-09-16-06-41\osm_pt.rou.xml"/>
+    <output-trip-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.pedestrian.trips.xml"/>
+    <route-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.pedestrian.rou.xml"/>
+    <persontrips value="True"/>
+    <persontrip.walk-opposite-factor value="0.8"/>
+    <prefix value="ped"/>
+    <trip-attributes value="modes=&quot;public&quot;"/>
+    <vehicle-class value="pedestrian"/>
+    <fringe-factor value="1"/>
+    <seed value="46"/>
+    <end value="1500.0"/>
+    <insertion-density value="15.0"/>
+    <duarouter-weights.tls-penalty value="20"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="ped_pedestrian" vClass="pedestrian"/>
+    <person id="ped0" depart="0.00" type="ped_pedestrian">
+        <personTrip from="639445481#1" to="1422863798#3" modes="public"/>
+    </person>
+    <person id="ped1" depart="20.13" type="ped_pedestrian">
+        <personTrip from="254441882#2" to="4074477#1" modes="public"/>
+    </person>
+    <person id="ped2" depart="40.27" type="ped_pedestrian">
+        <personTrip from="-359446335#3" to="180930525#0" modes="public"/>
+    </person>
+    <person id="ped3" depart="60.40" type="ped_pedestrian">
+        <personTrip from="254441882#1" to="797320896#2" modes="public"/>
+    </person>
+    <person id="ped4" depart="80.53" type="ped_pedestrian">
+        <personTrip from="-140097187#1" to="-1429110296#1" modes="public"/>
+    </person>
+    <person id="ped5" depart="100.67" type="ped_pedestrian">
+        <personTrip from="1201551425#1" to="359446335#3" modes="public"/>
+    </person>
+    <person id="ped6" depart="120.80" type="ped_pedestrian">
+        <personTrip from="359446335#9" to="-254075878#4" modes="public"/>
+    </person>
+    <person id="ped7" depart="140.93" type="ped_pedestrian">
+        <personTrip from="693207280#0" to="22937760#1" modes="public"/>
+    </person>
+    <person id="ped8" depart="161.06" type="ped_pedestrian">
+        <personTrip from="833994734" to="700236095#0" modes="public"/>
+    </person>
+    <person id="ped9" depart="181.20" type="ped_pedestrian">
+        <personTrip from="-22937760#0" to="847710842#0" modes="public"/>
+    </person>
+    <person id="ped10" depart="201.33" type="ped_pedestrian">
+        <personTrip from="1471660359#2" to="-26928577" modes="public"/>
+    </person>
+    <person id="ped11" depart="221.46" type="ped_pedestrian">
+        <personTrip from="1471660357" to="-1429110297#1" modes="public"/>
+    </person>
+    <person id="ped12" depart="241.60" type="ped_pedestrian">
+        <personTrip from="286343940#1" to="23511479#2" modes="public"/>
+    </person>
+    <person id="ped13" depart="261.73" type="ped_pedestrian">
+        <personTrip from="-23511479#2" to="-359446335#2" modes="public"/>
+    </person>
+    <person id="ped14" depart="281.86" type="ped_pedestrian">
+        <personTrip from="176384376#0" to="34839446#0" modes="public"/>
+    </person>
+    <person id="ped15" depart="302.00" type="ped_pedestrian">
+        <personTrip from="-66846954#1" to="-23511479#1" modes="public"/>
+    </person>
+    <person id="ped16" depart="322.13" type="ped_pedestrian">
+        <personTrip from="140097187#2" to="-1429110296#1" modes="public"/>
+    </person>
+    <person id="ped17" depart="342.26" type="ped_pedestrian">
+        <personTrip from="1201551430" to="53323935" modes="public"/>
+    </person>
+    <person id="ped18" depart="362.39" type="ped_pedestrian">
+        <personTrip from="-286343940#2" to="-847710842#0" modes="public"/>
+    </person>
+    <person id="ped19" depart="382.53" type="ped_pedestrian">
+        <personTrip from="322684110#1" to="-322684110#1" modes="public"/>
+    </person>
+    <person id="ped20" depart="402.66" type="ped_pedestrian">
+        <personTrip from="-249682388#1" to="-359446335#9" modes="public"/>
+    </person>
+    <person id="ped21" depart="422.79" type="ped_pedestrian">
+        <personTrip from="254441884#1" to="28320340#0" modes="public"/>
+    </person>
+    <person id="ped22" depart="442.93" type="ped_pedestrian">
+        <personTrip from="27606162#2" to="-1429110296#0" modes="public"/>
+    </person>
+    <person id="ped23" depart="463.06" type="ped_pedestrian">
+        <personTrip from="-700236095#1" to="-249682388#1" modes="public"/>
+    </person>
+    <person id="ped24" depart="483.19" type="ped_pedestrian">
+        <personTrip from="286343940#2" to="254075878#3" modes="public"/>
+    </person>
+    <person id="ped25" depart="503.33" type="ped_pedestrian">
+        <personTrip from="254441882#1" to="-286343937" modes="public"/>
+    </person>
+    <person id="ped26" depart="523.46" type="ped_pedestrian">
+        <personTrip from="23511479#2" to="-1429110296#0" modes="public"/>
+    </person>
+    <person id="ped27" depart="543.59" type="ped_pedestrian">
+        <personTrip from="-23511479#0" to="4074477#0" modes="public"/>
+    </person>
+    <person id="ped28" depart="563.73" type="ped_pedestrian">
+        <personTrip from="-286343940#0" to="-1134924666" modes="public"/>
+    </person>
+    <person id="ped29" depart="583.86" type="ped_pedestrian">
+        <personTrip from="28320340#1" to="-286343940#2" modes="public"/>
+    </person>
+    <person id="ped30" depart="603.99" type="ped_pedestrian">
+        <personTrip from="-847710842#0" to="254441881#0" modes="public"/>
+    </person>
+    <person id="ped31" depart="624.12" type="ped_pedestrian">
+        <personTrip from="797320896#0" to="-1201551430" modes="public"/>
+    </person>
+    <person id="ped32" depart="644.26" type="ped_pedestrian">
+        <personTrip from="26978220#2" to="-140097187#1" modes="public"/>
+    </person>
+    <person id="ped33" depart="664.39" type="ped_pedestrian">
+        <personTrip from="-180930525#0" to="1422863798#2" modes="public"/>
+    </person>
+    <person id="ped34" depart="684.52" type="ped_pedestrian">
+        <personTrip from="26978220#3" to="-254075878#4" modes="public"/>
+    </person>
+    <person id="ped35" depart="704.66" type="ped_pedestrian">
+        <personTrip from="359446335#2" to="286343935" modes="public"/>
+    </person>
+    <person id="ped36" depart="724.79" type="ped_pedestrian">
+        <personTrip from="1471660359#0" to="27606165#4" modes="public"/>
+    </person>
+    <person id="ped37" depart="744.92" type="ped_pedestrian">
+        <personTrip from="-26928576#0" to="1422863798#0" modes="public"/>
+    </person>
+    <person id="ped38" depart="765.06" type="ped_pedestrian">
+        <personTrip from="-847710843#0" to="-254075878#4" modes="public"/>
+    </person>
+    <person id="ped39" depart="785.19" type="ped_pedestrian">
+        <personTrip from="1201551425#1" to="26978220#5" modes="public"/>
+    </person>
+    <person id="ped40" depart="805.32" type="ped_pedestrian">
+        <personTrip from="28320340#3" to="639445481#4" modes="public"/>
+    </person>
+    <person id="ped41" depart="825.45" type="ped_pedestrian">
+        <personTrip from="-359446335#9" to="1422863798#1" modes="public"/>
+    </person>
+    <person id="ped42" depart="845.59" type="ped_pedestrian">
+        <personTrip from="-847710842#1" to="254075878#0" modes="public"/>
+    </person>
+    <person id="ped43" depart="865.72" type="ped_pedestrian">
+        <personTrip from="-359446335#7" to="639445481#4" modes="public"/>
+    </person>
+    <person id="ped44" depart="885.85" type="ped_pedestrian">
+        <personTrip from="1201551427#2" to="639445481#3" modes="public"/>
+    </person>
+    <person id="ped45" depart="905.99" type="ped_pedestrian">
+        <personTrip from="693207280#1" to="26978220#6" modes="public"/>
+    </person>
+    <person id="ped46" depart="926.12" type="ped_pedestrian">
+        <personTrip from="884930091" to="693207280#1" modes="public"/>
+    </person>
+    <person id="ped47" depart="946.25" type="ped_pedestrian">
+        <personTrip from="286343940#4" to="-833994733" modes="public"/>
+    </person>
+    <person id="ped48" depart="966.39" type="ped_pedestrian">
+        <personTrip from="1422864213#2" to="847710842#1" modes="public"/>
+    </person>
+    <person id="ped49" depart="986.52" type="ped_pedestrian">
+        <personTrip from="66846954#1" to="4073212#0" modes="public"/>
+    </person>
+    <person id="ped50" depart="1006.65" type="ped_pedestrian">
+        <personTrip from="-1429110297#1" to="26978220#3" modes="public"/>
+    </person>
+    <person id="ped51" depart="1026.79" type="ped_pedestrian">
+        <personTrip from="254441883#2" to="28320340#1" modes="public"/>
+    </person>
+    <person id="ped52" depart="1046.92" type="ped_pedestrian">
+        <personTrip from="-1201551427#2" to="66320231#1" modes="public"/>
+    </person>
+    <person id="ped53" depart="1067.05" type="ped_pedestrian">
+        <personTrip from="-286343937" to="-1134924666" modes="public"/>
+    </person>
+    <person id="ped54" depart="1087.18" type="ped_pedestrian">
+        <personTrip from="26978220#5" to="286343937" modes="public"/>
+    </person>
+    <person id="ped55" depart="1107.32" type="ped_pedestrian">
+        <personTrip from="28320340#1" to="-180930525#1" modes="public"/>
+    </person>
+    <person id="ped56" depart="1127.45" type="ped_pedestrian">
+        <personTrip from="-359446335#3" to="23511479#2" modes="public"/>
+    </person>
+    <person id="ped57" depart="1147.58" type="ped_pedestrian">
+        <personTrip from="254441883#2" to="286343937" modes="public"/>
+    </person>
+    <person id="ped58" depart="1167.72" type="ped_pedestrian">
+        <personTrip from="-1201551427#2" to="26978220#3" modes="public"/>
+    </person>
+    <person id="ped59" depart="1187.85" type="ped_pedestrian">
+        <personTrip from="-359446335#1" to="1287279184" modes="public"/>
+    </person>
+    <person id="ped60" depart="1207.98" type="ped_pedestrian">
+        <personTrip from="-26928577" to="1486074292#2" modes="public"/>
+    </person>
+    <person id="ped61" depart="1228.12" type="ped_pedestrian">
+        <personTrip from="-4073212#1" to="26928576#0" modes="public"/>
+    </person>
+    <person id="ped62" depart="1248.25" type="ped_pedestrian">
+        <personTrip from="-700236095#1" to="-254075878#0" modes="public"/>
+    </person>
+    <person id="ped63" depart="1268.38" type="ped_pedestrian">
+        <personTrip from="1201551427#2" to="-833994734" modes="public"/>
+    </person>
+    <person id="ped64" depart="1288.51" type="ped_pedestrian">
+        <personTrip from="-833994733" to="884930091" modes="public"/>
+    </person>
+    <person id="ped65" depart="1308.65" type="ped_pedestrian">
+        <personTrip from="254441882#3" to="4074477#2" modes="public"/>
+    </person>
+    <person id="ped66" depart="1328.78" type="ped_pedestrian">
+        <personTrip from="26978220#1" to="847710843#0" modes="public"/>
+    </person>
+    <person id="ped67" depart="1348.91" type="ped_pedestrian">
+        <personTrip from="1486074291#0" to="1471660359#1" modes="public"/>
+    </person>
+    <person id="ped68" depart="1369.05" type="ped_pedestrian">
+        <personTrip from="-66320231#1" to="-359446335#6" modes="public"/>
+    </person>
+    <person id="ped69" depart="1389.18" type="ped_pedestrian">
+        <personTrip from="639445481#6" to="1471660359#2" modes="public"/>
+    </person>
+    <person id="ped70" depart="1409.31" type="ped_pedestrian">
+        <personTrip from="26978220#3" to="693207280#2" modes="public"/>
+    </person>
+    <person id="ped71" depart="1429.45" type="ped_pedestrian">
+        <personTrip from="22937760#1" to="-286343940#1" modes="public"/>
+    </person>
+    <person id="ped72" depart="1449.58" type="ped_pedestrian">
+        <personTrip from="27606165#4" to="34839446#3" modes="public"/>
+    </person>
+    <person id="ped73" depart="1469.71" type="ped_pedestrian">
+        <personTrip from="700236095#0" to="1422864213#1" modes="public"/>
+    </person>
+    <person id="ped74" depart="1489.85" type="ped_pedestrian">
+        <personTrip from="-254075878#1" to="27606162#4" modes="public"/>
+    </person>
+</routes>

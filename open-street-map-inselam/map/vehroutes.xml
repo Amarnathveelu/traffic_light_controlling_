@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="2_bus_MO1:0" type="pt_bus" depart="15.00" departLane="0" arrival="62.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+    </vehicle>
+
+    <vehicle id="5_bus_672:2" type="pt_bus" depart="47.00" departLane="0" arrival="104.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="0_bus_RH:0" type="pt_bus" depart="3.00" departLane="0" arrival="112.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="4_bus_672:1" type="pt_bus" depart="47.00" departLane="0" arrival="112.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+    </vehicle>
+
+    <vehicle id="1_bus_GB:0" type="pt_bus" depart="15.00" departLane="0" arrival="115.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="3_bus_672:0" type="pt_bus" depart="47.00" departLane="0" arrival="165.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="12_bus_671:1" type="pt_bus" depart="126.00" departLane="0" arrival="168.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+    </vehicle>
+
+    <vehicle id="13_bus_WE1:0" type="pt_bus" depart="131.00" departLane="0" arrival="186.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="7_bus_673:0" type="pt_bus" depart="55.00" departLane="0" arrival="193.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="16_bus_X14:0" type="pt_bus" depart="136.00" departLane="0" arrival="194.00">
+        <route edges="254075887" />
+        <stop busStop="8225486152" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="9_bus_673:2" type="pt_bus" depart="60.00" departLane="0" arrival="198.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="6_bus_672:3" type="pt_bus" depart="104.00" departLane="0" arrival="217.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="15_bus_WE2:0" type="pt_bus" depart="157.00" departLane="0" arrival="223.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="8_bus_673:1" type="pt_bus" depart="104.00" departLane="0" arrival="244.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" />
+    </vehicle>
+
+    <vehicle id="10_bus_673:3" type="pt_bus" depart="93.00" departLane="0" arrival="250.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="19_bus_671:2" type="pt_bus" depart="165.00" departLane="0" arrival="261.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="11_bus_671:0" type="pt_bus" depart="126.00" departLane="0" arrival="267.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="14_bus_WE1:1" type="pt_bus" depart="186.00" departLane="0" arrival="269.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="17_bus_X14:1" type="pt_bus" depart="141.00" departLane="0" arrival="287.00">
+        <route edges="254075887 254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <stop busStop="8224276165" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="22_bus_H:0" type="pt_bus" depart="201.00" departLane="2" arrival="288.00">
+        <route edges="-1328552467 1328552469 -150032770 -700236089" />
+        <stop busStop="-2614084265" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="18_bus_X69:0" type="pt_bus" depart="160.00" departLane="1" arrival="298.00">
+        <route edges="53323929#0 53323929#1 4099808#0 4099808#1 249682388#0 249682388#2" />
+        <stop busStop="8225486150" duration="30.00" />
+        <stop busStop="7542261742" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="20_bus_MO1:1" type="pt_bus" depart="170.00" departLane="0" arrival="299.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="26_bus_DG:0" type="pt_bus" depart="227.00" departLane="0" arrival="330.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <stop busStop="8225486154" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="24_bus_H:1" type="pt_bus" depart="218.00" departLane="1" arrival="335.00">
+        <stop busStop="1629692345" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="23_bus_K:1" type="pt_bus" depart="204.00" departLane="1" arrival="364.00">
+        <route edges="700236089 1256624655 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="1629692345" duration="30.00" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="30_bus_WE2:1" type="pt_bus" depart="337.00" departLane="0" arrival="367.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+    </vehicle>
+
+    <vehicle id="25_bus_n71:0" type="pt_bus" depart="222.00" departLane="0" arrival="376.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="21_bus_K:0" type="pt_bus" depart="176.00" departLane="0" arrival="413.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1 -150032770 -700236089" />
+        <stop busStop="11141277926" duration="30.00" />
+        <stop busStop="-2614084265" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="27_bus_L:0" type="pt_bus" depart="253.00" departLane="0" arrival="414.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="32_bus_RH:1" type="pt_bus" depart="346.00" departLane="0" arrival="451.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="35_bus_X78:0" type="pt_bus" depart="415.00" departLane="0" arrival="451.00">
+        <route edges="-1420781784#0" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="28_bus_WE1:2" type="pt_bus" depart="337.00" departLane="0" arrival="466.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="31_bus_673:4" type="pt_bus" depart="337.00" departLane="0" arrival="478.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 140097187#1 140097187#2 700236095#0 140097189#1 140097189#2 140097189#3 140097189#4 140097189#5" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="29_bus_X74:0" type="pt_bus" depart="321.00" departLane="0" arrival="479.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="33_bus_X71:0" type="pt_bus" depart="353.00" departLane="0" arrival="482.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486154" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="36_bus_X78:1" type="pt_bus" depart="451.00" departLane="0" arrival="486.00">
+        <route edges="-1420781784#0" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="34_bus_GB:1" type="pt_bus" depart="362.00" departLane="0" arrival="489.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="37_bus_X78:2" type="pt_bus" depart="392.00" departLane="0" arrival="527.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="42_bus_671:4" type="pt_bus" depart="437.00" departLane="0" arrival="528.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="40_bus_X15:1" type="pt_bus" depart="439.00" departLane="0" arrival="531.00">
+        <route edges="254075887 254075887" />
+        <stop busStop="8224276165" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="41_bus_671:3" type="pt_bus" depart="451.00" departLane="0" arrival="563.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="43_bus_671:5" type="pt_bus" depart="443.00" departLane="0" arrival="566.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="38_bus_X78:3" type="pt_bus" depart="398.00" departLane="0" arrival="575.00">
+        <route edges="254075887 255874475#1 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486153" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="45_bus_K:3" type="pt_bus" depart="484.00" departLane="1" arrival="612.00">
+        <route edges="700236089 1256624655 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="1629692345" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="47_bus_L:1" type="pt_bus" depart="528.00" departLane="0" arrival="613.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="46_bus_AIR:0" type="pt_bus" depart="485.00" departLane="3" arrival="630.00">
+        <route edges="53323929#0 53323929#1 4099808#0 4099808#1 -1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 -1201551428" />
+        <stop busStop="-747697290" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="48_bus_678:0" type="pt_bus" depart="508.00" departLane="0" arrival="642.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="39_bus_X15:0" type="pt_bus" depart="406.00" departLane="0" arrival="664.00">
+        <route edges="254075887 254075887 255874475#1 140097187#1 140097187#2 700236095#0 -254075878#4 -254075878#2 -254075878#1 -254075878#0" />
+        <stop busStop="8225486152" duration="30.00" />
+        <stop busStop="8224276165" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="50_bus_n71:1" type="pt_bus" depart="535.00" departLane="0" arrival="665.00">
+        <route edges="254075887 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 1201687302#1 1201551432" />
+        <stop busStop="-448660060" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="44_bus_K:2" type="pt_bus" depart="483.00" departLane="0" arrival="679.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1 -150032770 -700236089" />
+        <stop busStop="11141277926" duration="30.00" />
+        <stop busStop="-2614084265" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="49_bus_672:4" type="pt_bus" depart="521.00" departLane="0" arrival="681.00">
+        <route edges="-1201551424#1 -1201551424#0 -1201551427#2 -1201551427#0 1201551425#0 1201551425#1 1420781784#1" />
+        <stop busStop="11141277926" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="52_bus_NHX:1" type="pt_bus" depart="583.00" departLane="2" arrival="715.00">
+        <route edges="249682388#2 140097187#1 140097187#2 700236095#0 1429110295 704995440#0 1408753525 1120283293#0" />
+        <stop busStop="8225486150" duration="30.00" />
+        <stop busStop="7542261742@7392171" duration="30.00" />
+    </vehicle>
+
+    <vehicle id="51_bus_NHX:0" type="pt_bus" depart="604.00" departLane="0" arrival="754.00">
+        <route edges="-1420781784#1 -1420781784#0 -1201551425#0 1201551427#0 1201551427#2 1201551424#0 1201551424#1 249682388#0 249682388#2 249682388#2" />
+        <stop busStop="-448660060" duration="30.00" />
+        <stop busStop="8225486150" duration="30.00" />
+    </vehicle>
+
+</routes>

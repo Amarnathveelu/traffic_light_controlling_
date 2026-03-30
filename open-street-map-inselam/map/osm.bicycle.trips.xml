@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09 16:07:55.411877 by Eclipse SUMO osmWebWizard.py v1_26_0+0000-fa7df22d7f1
+<configuration>
+    <net-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.net.xml.gz"/>
+    <output-trip-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.bicycle.trips.xml"/>
+    <route-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.bicycle.rou.xml"/>
+    <prefix value="bike"/>
+    <trip-attributes value="departLane=&quot;best&quot;"/>
+    <fringe-start-attributes value="departSpeed=&quot;max&quot;"/>
+    <vehicle-class value="bicycle"/>
+    <fringe-factor value="2"/>
+    <edge-permission value="bicycle"/>
+    <via-edge-types value="highway.motorway,highway.motorway_link,highway.trunk_link,highway.primary_link,highway.secondary_link,highway.tertiary_link"/>
+    <max-distance value="8000.0"/>
+    <remove-loops value="True"/>
+    <end value="1500.0"/>
+    <insertion-density value="5.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="bike_bicycle" vClass="bicycle"/>
+    <trip id="bike0" depart="0.00" from="23511479#0" to="-1201551427#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike1" depart="57.55" from="26928576#0" to="23511479#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike2" depart="115.10" from="4099808#1" to="-1429110296#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike3" depart="172.64" from="-53323935" to="-1201551428" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike4" depart="230.19" from="-23511479#1" to="140097189#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike5" depart="287.74" from="23511479#1" to="1420781784#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike6" depart="345.29" from="-23511479#2" to="1429110296#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike7" depart="402.83" from="359446335#1" to="-1201551424#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike8" depart="460.38" from="359446335#1" to="249682388#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike9" depart="517.93" from="4073212#0" to="1429110297#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike10" depart="575.48" from="-359446335#10" to="1420781784#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike11" depart="633.02" from="359446335#6" to="150016570#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike12" depart="690.57" from="4073212#1" to="1429110295" departLane="best" type="bike_bicycle"/>
+    <trip id="bike13" depart="748.12" from="254075887" to="-1408753525" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike14" depart="805.67" from="-1420781784#0" to="-359446335#6" departLane="best" type="bike_bicycle"/>
+    <trip id="bike15" depart="863.21" from="22937760#0" to="-847710842#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike16" depart="920.76" from="23511479#0" to="150016535#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike17" depart="978.31" from="4074477#2" to="-66846954#1" departLane="best" type="bike_bicycle"/>
+    <trip id="bike18" depart="1035.86" from="23511479#2" to="1120283293#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike19" depart="1093.40" from="-26928576#1" to="-359446335#0" departLane="best" type="bike_bicycle"/>
+    <trip id="bike20" depart="1150.95" from="847710843#0" to="140097189#2" departLane="best" type="bike_bicycle"/>
+    <trip id="bike21" depart="1208.50" from="359446335#0" to="1201551425#1" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike22" depart="1266.05" from="847710843#0" to="140097189#5" departLane="best" type="bike_bicycle"/>
+    <trip id="bike23" depart="1323.59" from="833994734" to="359446335#10" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike24" depart="1381.14" from="254075878#0" to="1408753525" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike25" depart="1438.69" from="-1420781784#1" to="1201551427#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+    <trip id="bike26" depart="1496.24" from="23511479#0" to="-1201551427#2" departLane="best" type="bike_bicycle" departSpeed="max"/>
+</routes>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-09T16:08:07.030723+05:30 by Eclipse SUMO duarouter 1.26.0
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.net.xml.gz"/>
+        <route-files value="C:\Users\Administrator\2026-03-09-16-06-41\osm.truck.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\Administrator\2026-03-09-16-06-41\osm.truck.trips.xml.tmp"/>
+        <alternatives-output value="NUL"/>
+        <write-trips value="true"/>
+    </output>
+
+    <processing>
+        <remove-loops value="true"/>
+    </processing>
+
+    <time>
+        <begin value="0.0"/>
+        <end value="1500.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="truck_truck" vClass="truck"/>
+    <trip id="truck7" type="truck_truck" depart="220.87" departLane="best" departSpeed="max" from="4073212#0" to="140097189#5"/>
+    <trip id="truck10" type="truck_truck" depart="315.53" departLane="best" departSpeed="max" from="4073212#0" to="140097189#5"/>
+    <trip id="truck46" type="truck_truck" depart="1451.46" departLane="best" departSpeed="max" from="53323929#0" to="140097189#5"/>
+</routes>

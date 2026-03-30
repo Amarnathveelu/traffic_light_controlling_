@@ -1,0 +1,29 @@
+2026-03-21 18:28:00,504 [J4] main: Starting Smart Traffic AI Pipeline
+2026-03-21 18:28:00,504 [J4] main: Config: {
+  "video_source": "D:\\Zhahi Clinet Projects\\smart-traffic-system\\video_footages\\junction4.mp4",
+  "model": "yolov8n.pt",
+  "confidence": 0.3,
+  "num_lanes": 2,
+  "lane_capacities": [
+    20,
+    20
+  ],
+  "process_every_n": 3,
+  "backend_url": "http://localhost:5000/api/traffic",
+  "backend_token": "",
+  "show_preview": false,
+  "fps_target": 25,
+  "junction_id": 4,
+  "stream_port": 8768
+}
+2026-03-21 18:28:06,985 [J4] detection: Loading YOLO model: yolov8n.pt on cpu
+2026-03-21 18:28:10,915 [J4] detection: YOLO model loaded and warmed up.
+2026-03-21 18:28:11,107 [J4] video_capture: Video source opened: 1280x720 @ 30.0fps | source=D:\Zhahi Clinet Projects\smart-traffic-system\video_footages\junction4.mp4
+2026-03-21 18:28:11,168 [J4] main: Video capture started. Press Ctrl+C to stop.
+2026-03-21 18:29:07,044 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:29:50,432 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:30:23,513 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:31:18,817 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:32:08,593 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:32:55,460 [J4] video_capture: Video file ended – looping back to start.
+2026-03-21 18:33:48,407 [J4] video_capture: Video file ended – looping back to start.
